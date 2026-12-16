@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "international-engineering-conference-3",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": null,
+    "location": null,
+    "cover": "/media/sce-conference.webp",
+    "gallery": [
+      "/media/collage/p49.webp"
+    ],
+    "featured": false,
+    "order": 19,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      49
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "المؤتمر الهندسي الدولي الثالث",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "international-engineering-conference-3",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": null,
+    "location": null,
+    "cover": "/media/sce-conference.webp",
+    "gallery": [
+      "/media/collage/p49.webp"
+    ],
+    "featured": false,
+    "order": 19,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      49
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "3rd International Engineering Conference & Exhibition",
+    "client": null,
+    "scope": []
+  }
+}

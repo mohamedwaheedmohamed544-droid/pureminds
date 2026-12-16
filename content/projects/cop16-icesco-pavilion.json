@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "cop16-icesco-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/cop16-icesco.webp",
+    "gallery": [
+      "/media/collage/p58.webp"
+    ],
+    "featured": false,
+    "order": 25,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      58
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "مؤتمر الأطراف السادس عشر — جناح الإيسيسكو",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "cop16-icesco-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/cop16-icesco.webp",
+    "gallery": [
+      "/media/collage/p58.webp"
+    ],
+    "featured": false,
+    "order": 25,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      58
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "UNCCD COP16 — ICESCO Pavilion",
+    "client": null,
+    "scope": []
+  }
+}

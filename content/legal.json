@@ -1,0 +1,55 @@
+{
+  "status": "DRAFT — requires review by PureMinds legal counsel before publication",
+  "docs": {
+    "privacy": {
+      "ar": { "title": "سياسة الخصوصية", "sections": [
+        ["من نحن", "تشغّل بيورمايندز هذا الموقع. للاستفسارات المتعلقة بالخصوصية: Bd@pureminds.com.sa."],
+        ["البيانات التي نجمعها", "البيانات التي تقدمها طوعًا عبر نماذج «ابدأ مشروعك» و«تواصل معنا» (الاسم، البريد الإلكتروني، رقم الجوال، اسم الجهة، تفاصيل المشروع، والمستندات المرفقة إن وجدت)، وبيانات تقنية ضرورية لتشغيل الموقع وأمنه."],
+        ["أغراض المعالجة", "الرد على طلبك، إعداد العروض، إدارة علاقات العملاء، وتحسين الموقع عند موافقتك على القياس."],
+        ["الأساس النظامي", "نعالج البيانات وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية ولوائحه، بناءً على موافقتك أو لاتخاذ خطوات بطلب منك قبل التعاقد."],
+        ["المشاركة والنقل", "لا نبيع بياناتك. قد نشاركها مع مزودي خدمات معتمدين (مثل نظام إدارة علاقات العملاء أو الاستضافة) بموجب اتفاقيات تحمي البيانات. يُوثَّق أي نقل خارج المملكة وفق الأنظمة."],
+        ["الاحتفاظ", "نحتفظ بالبيانات للمدة اللازمة لتحقيق الغرض أو وفق ما تتطلبه الأنظمة، ثم تُحذف أو تُجهّل."],
+        ["حقوقك", "يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها أو سحب موافقتك عبر Bd@pureminds.com.sa."],
+        ["التحديثات", "قد نحدّث هذه السياسة ونعلن التاريخ الأحدث في هذه الصفحة."]
+      ] },
+      "en": { "title": "Privacy Policy", "sections": [
+        ["Who we are", "This website is operated by PureMinds. For privacy questions: Bd@pureminds.com.sa."],
+        ["Data we collect", "Information you provide through the “Start a Project” and “Contact” forms (name, email, mobile number, organisation, project details and any attached documents), and technical data required to operate and secure the site."],
+        ["Purposes", "Responding to your request, preparing proposals, managing client relationships and — with your consent — improving the site through measurement."],
+        ["Legal basis", "We process data under the Saudi Personal Data Protection Law (PDPL) and its regulations, based on your consent or to take pre-contractual steps at your request."],
+        ["Sharing and transfers", "We do not sell your data. We may share it with approved service providers (such as CRM or hosting) under data-protection agreements. Any transfer outside the Kingdom is documented as the law requires."],
+        ["Retention", "Data is kept only as long as necessary for the purpose or as required by law, then deleted or anonymised."],
+        ["Your rights", "You may request access, correction or deletion of your data, or withdraw consent, via Bd@pureminds.com.sa."],
+        ["Updates", "We may update this policy and will show the latest date on this page."]
+      ] }
+    },
+    "terms": {
+      "ar": { "title": "شروط الاستخدام", "sections": [
+        ["القبول", "باستخدامك هذا الموقع فإنك توافق على هذه الشروط."],
+        ["الملكية الفكرية", "المحتوى والصور والعلامات في هذا الموقع مملوكة لبيورمايندز أو لأصحابها، ولا يجوز استخدامها دون إذن كتابي."],
+        ["دقة المعلومات", "نسعى لدقة المعلومات، وقد تُحدَّث دون إشعار. لا تُعد المعلومات عرضًا تعاقديًا."],
+        ["الروابط الخارجية", "لسنا مسؤولين عن محتوى المواقع الخارجية."],
+        ["القانون المطبق", "تخضع هذه الشروط لأنظمة المملكة العربية السعودية."]
+      ] },
+      "en": { "title": "Terms of Use", "sections": [
+        ["Acceptance", "By using this website you agree to these terms."],
+        ["Intellectual property", "Content, images and marks on this site belong to PureMinds or their respective owners and may not be used without written permission."],
+        ["Accuracy", "We aim for accurate information, which may change without notice. Nothing on this site constitutes a contractual offer."],
+        ["External links", "We are not responsible for the content of external websites."],
+        ["Governing law", "These terms are governed by the laws of the Kingdom of Saudi Arabia."]
+      ] }
+    },
+    "cookies": {
+      "ar": { "title": "ملفات الارتباط والتخزين", "sections": [
+        ["التخزين الضروري", "نحفظ في متصفحك تفضيلات اللغة والصوت وموافقة ملفات الارتباط ومسودة نموذج الطلب (تخزين الجلسة). لا تُرسل هذه البيانات إلينا."],
+        ["القياس", "لا يعمل أي قياس أو تتبع إلا بعد موافقتك. يمكنك تغيير اختيارك بمسح بيانات الموقع من متصفحك."],
+        ["الطرف الثالث", "لا يتضمن الموقع حاليًا أدوات تتبع من أطراف ثالثة."]
+      ] },
+      "en": { "title": "Cookies & Storage", "sections": [
+        ["Essential storage", "We store your language, sound and consent preferences, and a draft of the brief form (session storage), in your browser. This data is not sent to us."],
+        ["Measurement", "No measurement or tracking runs unless you consent. You can change your choice by clearing this site's data in your browser."],
+        ["Third parties", "The site currently includes no third-party tracking tools."]
+      ] }
+    }
+  }
+}

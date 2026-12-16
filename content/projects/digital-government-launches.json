@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "digital-government-launches",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/dga-launches.webp",
+    "gallery": [
+      "/media/collage/p45.webp"
+    ],
+    "featured": false,
+    "order": 18,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      45
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل إطلاقات الحكومة الرقمية",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "digital-government-launches",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/dga-launches.webp",
+    "gallery": [
+      "/media/collage/p45.webp"
+    ],
+    "featured": false,
+    "order": 18,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      45
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Digital Government Launches Ceremony",
+    "client": null,
+    "scope": []
+  }
+}

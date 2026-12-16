@@ -1,0 +1,126 @@
+{
+  "ar": {
+    "contact": {
+      "email": "Bd@pureminds.com.sa",
+      "phone": "+966114856188",
+      "fax": "+966114851712",
+      "address": null
+    },
+    "profilePdf": null,
+    "stats": [
+      {
+        "id": "employees",
+        "value": "275+",
+        "verification": "profile",
+        "source": "pp. 4, 9, 29"
+      },
+      {
+        "id": "saudi",
+        "value": "90%",
+        "verification": "profile",
+        "source": "pp. 4, 9, 29"
+      },
+      {
+        "id": "partners",
+        "value": "120+",
+        "verification": "conflict",
+        "source": "p. 9 & p. 31 say 120+; p. 4 says 45+"
+      },
+      {
+        "id": "sales",
+        "value": "25+",
+        "verification": "profile",
+        "source": "pp. 4, 9"
+      },
+      {
+        "id": "ops",
+        "value": "24/7",
+        "verification": "profile",
+        "source": "pp. 4, 9 (written 7/24)"
+      },
+      {
+        "id": "studio",
+        "value": "300 m²",
+        "verification": "profile",
+        "source": "pp. 11, 19 (20 m × 15 m)"
+      }
+    ],
+    "name": "بيورمايندز",
+    "positioning": "PUREMINDS CREATIVE CO.",
+    "statement": "عقول صافية بأثر أصيل",
+    "statementLatin": "PURE-MINDS WITH AUTHENTIC IMPACT.",
+    "tagline": "من الفكرة إلى الأثر.. مالنا حدود",
+    "about": "بيورمايندز مجموعة سعودية متكاملة تعمل في تصميم وإدارة وتنفيذ التجارب والفعاليات والحملات الاتصالية. تجمع داخل منظومتها بين الفكرة الإبداعية، والتخطيط، والإنتاج، والتصنيع، والتشغيل، والتوثيق؛ لتمنح الجهات الحكومية والمؤسسات الكبرى شريكًا قادرًا على إدارة المشروع من بدايته حتى اكتمال أثره.",
+    "approach": "نبدأ بفهم الرسالة والجمهور وسياق المشاركة، ثم نصوغ المفهوم، ونبني التجربة، ونقود التنفيذ الميداني وصولًا إلى مخرجات واضحة قابلة للتوثيق والقياس.",
+    "statLabels": {
+      "employees": "موظف",
+      "saudi": "كوادر وطنية",
+      "partners": "شريك نجاح",
+      "sales": "شريك مبيعات",
+      "ops": "جاهزية تشغيلية",
+      "studio": "استوديو إنتاج"
+    }
+  },
+  "en": {
+    "contact": {
+      "email": "Bd@pureminds.com.sa",
+      "phone": "+966114856188",
+      "fax": "+966114851712",
+      "address": null
+    },
+    "profilePdf": null,
+    "stats": [
+      {
+        "id": "employees",
+        "value": "275+",
+        "verification": "profile",
+        "source": "pp. 4, 9, 29"
+      },
+      {
+        "id": "saudi",
+        "value": "90%",
+        "verification": "profile",
+        "source": "pp. 4, 9, 29"
+      },
+      {
+        "id": "partners",
+        "value": "120+",
+        "verification": "conflict",
+        "source": "p. 9 & p. 31 say 120+; p. 4 says 45+"
+      },
+      {
+        "id": "sales",
+        "value": "25+",
+        "verification": "profile",
+        "source": "pp. 4, 9"
+      },
+      {
+        "id": "ops",
+        "value": "24/7",
+        "verification": "profile",
+        "source": "pp. 4, 9 (written 7/24)"
+      },
+      {
+        "id": "studio",
+        "value": "300 m²",
+        "verification": "profile",
+        "source": "pp. 11, 19 (20 m × 15 m)"
+      }
+    ],
+    "name": "PureMinds",
+    "positioning": "PUREMINDS CREATIVE CO.",
+    "statement": "PURE-MINDS WITH AUTHENTIC IMPACT.",
+    "statementLatin": "PURE-MINDS WITH AUTHENTIC IMPACT.",
+    "tagline": "From idea to impact — no limits.",
+    "about": "PureMinds is an integrated Saudi group that designs, manages and delivers experiences, events and communication campaigns. Its ecosystem brings creative thinking, planning, production, fabrication, operations and documentation under one roof — giving government entities and major organisations a partner able to run a project from its first idea to its full impact.",
+    "approach": "We start by understanding the message, the audience and the context of participation. Then we shape the concept, build the experience and lead on-ground delivery — through to clear outcomes that can be documented and measured.",
+    "statLabels": {
+      "employees": "Employees",
+      "saudi": "Saudi talent",
+      "partners": "Success partners",
+      "sales": "Sales partners",
+      "ops": "Operational readiness",
+      "studio": "Production studio"
+    }
+  }
+}

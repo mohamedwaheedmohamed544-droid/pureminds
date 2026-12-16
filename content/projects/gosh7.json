@@ -1,0 +1,66 @@
+{
+  "ar": {
+    "slug": "gosh7",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": 2025,
+    "location": null,
+    "cover": "/media/gosh7-cover.webp",
+    "gallery": [
+      "/media/collage/p35.webp"
+    ],
+    "featured": true,
+    "order": 1,
+    "published": true,
+    "verification": "profile",
+    "sourcePages": [
+      35
+    ],
+    "scopeKnown": true,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "المؤتمر الدولي السابع للسلامة والصحة المهنية (GOSH7)",
+    "client": null,
+    "scope": [
+      "إدارة",
+      "تنفيذ",
+      "تشغيل"
+    ]
+  },
+  "en": {
+    "slug": "gosh7",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": 2025,
+    "location": null,
+    "cover": "/media/gosh7-cover.webp",
+    "gallery": [
+      "/media/collage/p35.webp"
+    ],
+    "featured": true,
+    "order": 1,
+    "published": true,
+    "verification": "profile",
+    "sourcePages": [
+      35
+    ],
+    "scopeKnown": true,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "7th International Conference on Occupational Safety & Health (GOSH7)",
+    "client": null,
+    "scope": [
+      "Management",
+      "Execution",
+      "Operations"
+    ]
+  }
+}

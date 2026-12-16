@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "electrathon-2025",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": 2025,
+    "location": null,
+    "cover": "/media/electrathon-2025.webp",
+    "gallery": [
+      "/media/collage/p55.webp"
+    ],
+    "featured": false,
+    "order": 22,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      55
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "إلكتراثون 2025",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "electrathon-2025",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": 2025,
+    "location": null,
+    "cover": "/media/electrathon-2025.webp",
+    "gallery": [
+      "/media/collage/p55.webp"
+    ],
+    "featured": false,
+    "order": 22,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      55
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Electrathon 2025",
+    "client": null,
+    "scope": []
+  }
+}

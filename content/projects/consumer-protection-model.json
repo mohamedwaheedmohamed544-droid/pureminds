@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "consumer-protection-model",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-consumer.webp",
+    "gallery": [
+      "/media/collage/p39.webp"
+    ],
+    "featured": false,
+    "order": 14,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      39
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل إطلاق نموذج حماية المستهلك",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "consumer-protection-model",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-consumer.webp",
+    "gallery": [
+      "/media/collage/p39.webp"
+    ],
+    "featured": false,
+    "order": 14,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      39
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Consumer Protection Model Launch",
+    "client": null,
+    "scope": []
+  }
+}

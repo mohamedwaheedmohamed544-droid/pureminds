@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "sera-transformation-program",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-transformation.webp",
+    "gallery": [
+      "/media/collage/p43.webp"
+    ],
+    "featured": false,
+    "order": 16,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      43
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل إطلاق برنامج التحول — الهيئة السعودية لتنظيم الكهرباء",
+    "client": "الهيئة السعودية لتنظيم الكهرباء",
+    "scope": []
+  },
+  "en": {
+    "slug": "sera-transformation-program",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-transformation.webp",
+    "gallery": [
+      "/media/collage/p43.webp"
+    ],
+    "featured": false,
+    "order": 16,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      43
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Transformation Program Launch — Saudi Electricity Regulatory Authority",
+    "client": "Saudi Electricity Regulatory Authority",
+    "scope": []
+  }
+}

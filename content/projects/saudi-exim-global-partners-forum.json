@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "saudi-exim-global-partners-forum",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/saudi-exim.webp",
+    "gallery": [
+      "/media/collage/p46.webp"
+    ],
+    "featured": true,
+    "order": 8,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      46
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "المنتدى العالمي لشركاء بنك التصدير والاستيراد السعودي",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "saudi-exim-global-partners-forum",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/saudi-exim.webp",
+    "gallery": [
+      "/media/collage/p46.webp"
+    ],
+    "featured": true,
+    "order": 8,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      46
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Saudi EXIM Bank Global Partners Forum",
+    "client": null,
+    "scope": []
+  }
+}

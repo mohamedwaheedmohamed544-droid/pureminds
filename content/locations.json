@@ -1,0 +1,304 @@
+{
+  "items": [
+    {
+      "id": "riyadh",
+      "lat": 24.71,
+      "lng": 46.68,
+      "kind": "base",
+      "name": {
+        "ar": "الرياض",
+        "en": "Riyadh"
+      },
+      "country": {
+        "ar": "المملكة العربية السعودية",
+        "en": "Saudi Arabia"
+      },
+      "projects": [
+        "gosh7",
+        "cityscape-global-2025",
+        "leap-2024",
+        "world-defense-show-2024",
+        "cop16-icesco-pavilion"
+      ],
+      "verification": "inferred",
+      "note": "HQ city inferred from +966 11 numbers; office address not in profile."
+    },
+    {
+      "id": "taif",
+      "lat": 21.27,
+      "lng": 40.42,
+      "kind": "project",
+      "name": {
+        "ar": "الطائف",
+        "en": "Taif"
+      },
+      "country": {
+        "ar": "المملكة العربية السعودية",
+        "en": "Saudi Arabia"
+      },
+      "projects": [
+        "taif-airport-terminal"
+      ],
+      "verification": "inferred"
+    },
+    {
+      "id": "aljouf",
+      "lat": 29.97,
+      "lng": 40.2,
+      "kind": "project",
+      "name": {
+        "ar": "الجوف",
+        "en": "Al-Jouf"
+      },
+      "country": {
+        "ar": "المملكة العربية السعودية",
+        "en": "Saudi Arabia"
+      },
+      "projects": [
+        "aljouf-airport"
+      ],
+      "verification": "inferred"
+    },
+    {
+      "id": "kharj",
+      "lat": 24.15,
+      "lng": 47.31,
+      "kind": "project",
+      "name": {
+        "ar": "الخرج",
+        "en": "Al-Kharj"
+      },
+      "country": {
+        "ar": "المملكة العربية السعودية",
+        "en": "Saudi Arabia"
+      },
+      "projects": [
+        "kharj-industrial-forum"
+      ],
+      "verification": "inferred"
+    },
+    {
+      "id": "dubai",
+      "lat": 25.2,
+      "lng": 55.27,
+      "kind": "international",
+      "name": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "country": {
+        "ar": "الإمارات",
+        "en": "UAE"
+      },
+      "projects": [],
+      "event": {
+        "ar": "إكسبو 2020 دبي",
+        "en": "Expo 2020 Dubai"
+      },
+      "verification": "profile"
+    },
+    {
+      "id": "osaka",
+      "lat": 34.69,
+      "lng": 135.5,
+      "kind": "international",
+      "name": {
+        "ar": "أوساكا",
+        "en": "Osaka"
+      },
+      "country": {
+        "ar": "اليابان",
+        "en": "Japan"
+      },
+      "projects": [
+        "expo-2025-osaka"
+      ],
+      "event": {
+        "ar": "إكسبو 2025 أوساكا كانساي",
+        "en": "Expo 2025 Osaka, Kansai"
+      },
+      "verification": "profile"
+    },
+    {
+      "id": "munich",
+      "lat": 48.14,
+      "lng": 11.58,
+      "kind": "international",
+      "name": {
+        "ar": "ميونخ",
+        "en": "Munich"
+      },
+      "country": {
+        "ar": "ألمانيا",
+        "en": "Germany"
+      },
+      "projects": [],
+      "event": {
+        "ar": "IFAT ميونخ 2024",
+        "en": "IFAT Munich 2024"
+      },
+      "verification": "profile"
+    },
+    {
+      "id": "hannover",
+      "lat": 52.37,
+      "lng": 9.73,
+      "kind": "international",
+      "name": {
+        "ar": "هانوفر",
+        "en": "Hannover"
+      },
+      "country": {
+        "ar": "ألمانيا",
+        "en": "Germany"
+      },
+      "projects": [],
+      "event": {
+        "ar": "هانوفر ميسي",
+        "en": "Hannover Messe"
+      },
+      "verification": "conflict",
+      "note": "p. 12 lists Hannover Messe; p. 69 photos are captioned as Hannover Messe 'World of Industry' – Istanbul (WIN). Confirm which event(s)."
+    },
+    {
+      "id": "istanbul",
+      "lat": 41.01,
+      "lng": 28.98,
+      "kind": "international",
+      "name": {
+        "ar": "إسطنبول",
+        "en": "Istanbul"
+      },
+      "country": {
+        "ar": "تركيا",
+        "en": "Türkiye"
+      },
+      "projects": [
+        "win-istanbul-saudi-pavilion"
+      ],
+      "verification": "caption"
+    },
+    {
+      "id": "baku",
+      "lat": 40.41,
+      "lng": 49.87,
+      "kind": "international",
+      "name": {
+        "ar": "باكو",
+        "en": "Baku"
+      },
+      "country": {
+        "ar": "أذربيجان",
+        "en": "Azerbaijan"
+      },
+      "projects": [
+        "cop29-saudi-pavilion"
+      ],
+      "verification": "inferred"
+    },
+    {
+      "id": "manama",
+      "lat": 26.22,
+      "lng": 50.58,
+      "kind": "international",
+      "name": {
+        "ar": "المنامة",
+        "en": "Manama"
+      },
+      "country": {
+        "ar": "البحرين",
+        "en": "Bahrain"
+      },
+      "projects": [
+        "gcc-power-2024"
+      ],
+      "verification": "conflict",
+      "note": "GCC Power 2024 photos show Gulf Hotel Bahrain, but Bahrain is not among the 10 flags on p. 12."
+    },
+    {
+      "id": "china",
+      "lat": 35,
+      "lng": 104,
+      "kind": "country",
+      "name": {
+        "ar": "الصين",
+        "en": "China"
+      },
+      "country": {
+        "ar": "الصين",
+        "en": "China"
+      },
+      "projects": [],
+      "verification": "profile",
+      "note": "Flag only; no project detail in profile."
+    },
+    {
+      "id": "oman",
+      "lat": 21.5,
+      "lng": 57,
+      "kind": "country",
+      "name": {
+        "ar": "سلطنة عمان",
+        "en": "Oman"
+      },
+      "country": {
+        "ar": "سلطنة عمان",
+        "en": "Oman"
+      },
+      "projects": [],
+      "verification": "profile",
+      "note": "Flag only."
+    },
+    {
+      "id": "singapore",
+      "lat": 1.35,
+      "lng": 103.82,
+      "kind": "country",
+      "name": {
+        "ar": "سنغافورة",
+        "en": "Singapore"
+      },
+      "country": {
+        "ar": "سنغافورة",
+        "en": "Singapore"
+      },
+      "projects": [],
+      "verification": "profile",
+      "note": "Flag only."
+    },
+    {
+      "id": "switzerland",
+      "lat": 46.8,
+      "lng": 8.2,
+      "kind": "country",
+      "name": {
+        "ar": "سويسرا",
+        "en": "Switzerland"
+      },
+      "country": {
+        "ar": "سويسرا",
+        "en": "Switzerland"
+      },
+      "projects": [],
+      "verification": "profile",
+      "note": "Flag only."
+    },
+    {
+      "id": "egypt",
+      "lat": 26.8,
+      "lng": 30.8,
+      "kind": "country",
+      "name": {
+        "ar": "مصر",
+        "en": "Egypt"
+      },
+      "country": {
+        "ar": "مصر",
+        "en": "Egypt"
+      },
+      "projects": [],
+      "verification": "profile",
+      "note": "Flag only."
+    }
+  ]
+}

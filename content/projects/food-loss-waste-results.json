@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "food-loss-waste-results",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/food-loss.webp",
+    "gallery": [
+      "/media/collage/p54.webp"
+    ],
+    "featured": false,
+    "order": 21,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      54
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل إعلان نتائج قياس الفقد والهدر الغذائي الثاني",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "food-loss-waste-results",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/food-loss.webp",
+    "gallery": [
+      "/media/collage/p54.webp"
+    ],
+    "featured": false,
+    "order": 21,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      54
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Second Food Loss & Waste Measurement Results Ceremony",
+    "client": null,
+    "scope": []
+  }
+}

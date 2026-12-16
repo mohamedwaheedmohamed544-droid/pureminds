@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "kharj-industrial-forum",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": null,
+    "location": {
+      "ar": "الخرج",
+      "en": "Al-Kharj"
+    },
+    "cover": "/media/kharj-forum.webp",
+    "gallery": [
+      "/media/collage/p73.webp"
+    ],
+    "featured": false,
+    "order": 31,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      73
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "منتدى الخرج الصناعي",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "kharj-industrial-forum",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": null,
+    "location": {
+      "ar": "الخرج",
+      "en": "Al-Kharj"
+    },
+    "cover": "/media/kharj-forum.webp",
+    "gallery": [
+      "/media/collage/p73.webp"
+    ],
+    "featured": false,
+    "order": 31,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      73
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Al-Kharj Industrial Forum",
+    "client": null,
+    "scope": []
+  }
+}

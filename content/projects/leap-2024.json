@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "leap-2024",
+    "category": "exhibitions-booths",
+    "sector": "technology",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/leap-2024.webp",
+    "gallery": [
+      "/media/collage/p74.webp"
+    ],
+    "featured": true,
+    "order": 10,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      74
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "معرض ليب 2024",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "leap-2024",
+    "category": "exhibitions-booths",
+    "sector": "technology",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/leap-2024.webp",
+    "gallery": [
+      "/media/collage/p74.webp"
+    ],
+    "featured": true,
+    "order": 10,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      74
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "LEAP 2024",
+    "client": null,
+    "scope": []
+  }
+}

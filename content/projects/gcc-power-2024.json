@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "gcc-power-2024",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": 2024,
+    "location": {
+      "ar": "البحرين",
+      "en": "Bahrain"
+    },
+    "cover": "/media/gcc-power-2024.webp",
+    "gallery": [
+      "/media/collage/p59.webp"
+    ],
+    "featured": false,
+    "order": 26,
+    "published": true,
+    "verification": "conflict",
+    "sourcePages": [
+      59
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "مؤتمر كهرباء الخليج GCC Power 2024",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "gcc-power-2024",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": 2024,
+    "location": {
+      "ar": "البحرين",
+      "en": "Bahrain"
+    },
+    "cover": "/media/gcc-power-2024.webp",
+    "gallery": [
+      "/media/collage/p59.webp"
+    ],
+    "featured": false,
+    "order": 26,
+    "published": true,
+    "verification": "conflict",
+    "sourcePages": [
+      59
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "GCC Power 2024",
+    "client": null,
+    "scope": []
+  }
+}

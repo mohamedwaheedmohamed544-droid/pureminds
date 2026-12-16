@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "conferences-events",
+      "n": "01",
+      "name": {
+        "ar": "المؤتمرات والفعاليات",
+        "en": "Conferences & Events"
+      }
+    },
+    {
+      "id": "exhibitions-booths",
+      "n": "02",
+      "name": {
+        "ar": "المعارض والأجنحة",
+        "en": "Exhibitions & Booths"
+      }
+    },
+    {
+      "id": "strategy-consulting",
+      "n": "03",
+      "name": {
+        "ar": "الخدمات الاستراتيجية والاستشارية",
+        "en": "Strategic & Consulting Services"
+      }
+    },
+    {
+      "id": "advertising-campaigns",
+      "n": "04",
+      "name": {
+        "ar": "الحملات الإعلانية",
+        "en": "Advertising Campaigns"
+      }
+    },
+    {
+      "id": "media-centers",
+      "n": "05",
+      "name": {
+        "ar": "المراكز الإعلامية",
+        "en": "Media Centers"
+      }
+    },
+    {
+      "id": "marketing-designs",
+      "n": "06",
+      "name": {
+        "ar": "التصاميم التسويقية",
+        "en": "Marketing Designs"
+      }
+    },
+    {
+      "id": "identities",
+      "n": "07",
+      "name": {
+        "ar": "الهويات البصرية والمواد الإبداعية",
+        "en": "Visual Identities & Creative Materials"
+      }
+    }
+  ],
+  "notes": "Categories 03–07 are empty placeholders in the profile (pp. 85–94)."
+}

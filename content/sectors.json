@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "id": "energy",
+      "name": {
+        "ar": "الطاقة والمرافق",
+        "en": "Energy & Utilities"
+      }
+    },
+    {
+      "id": "government",
+      "name": {
+        "ar": "القطاع الحكومي",
+        "en": "Government"
+      }
+    },
+    {
+      "id": "aviation",
+      "name": {
+        "ar": "الطيران والخدمات اللوجستية",
+        "en": "Aviation & Logistics"
+      }
+    },
+    {
+      "id": "defense",
+      "name": {
+        "ar": "الدفاع والأمن",
+        "en": "Defence & Security"
+      }
+    },
+    {
+      "id": "industry",
+      "name": {
+        "ar": "الصناعة والبيئة",
+        "en": "Industry & Environment"
+      }
+    },
+    {
+      "id": "education",
+      "name": {
+        "ar": "التعليم والشباب",
+        "en": "Education & Youth"
+      }
+    },
+    {
+      "id": "economy",
+      "name": {
+        "ar": "الاقتصاد والتمويل",
+        "en": "Economy & Finance"
+      }
+    },
+    {
+      "id": "urban",
+      "name": {
+        "ar": "العقار والتطوير الحضري",
+        "en": "Real Estate & Urban"
+      }
+    },
+    {
+      "id": "technology",
+      "name": {
+        "ar": "التقنية والابتكار",
+        "en": "Technology & Innovation"
+      }
+    }
+  ],
+  "notes": "Sector taxonomy is an editorial proposal by the web team — PureMinds to approve."
+}

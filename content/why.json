@@ -1,0 +1,16 @@
+{
+  "ar": { "items": [
+    { "title": "شمولية الخدمات", "body": "3 خدمات رئيسية تحت مظلة واحدة: من المعارض والمؤتمرات إلى الإنتاج السينمائي وإدارة المراكز الإعلامية." },
+    { "title": "قدرات داخلية متكاملة", "body": "منظومة من الشركات المملوكة تغطي التصنيع، والإنتاج السينمائي، والتسويق الرقمي، والطباعة." },
+    { "title": "شبكة شركات وشركاء", "body": "شركاء ريادة متخصصون في العلامة التجارية والتسويق الرقمي إلى جانب شركاء المبيعات والمجتمع." },
+    { "title": "استوديو ومرافق إنتاج", "body": "استوديو إنتاج احترافي متعدد الاستخدامات بمساحة 300م² مجهز بأحدث الأنظمة التقنية." }
+  ] },
+  "en": { "items": [
+    { "title": "Comprehensive services", "body": "Three core services under one umbrella — from exhibitions and conferences to cinematic production and media-center management." },
+    { "title": "Integrated in-house capabilities", "body": "An ecosystem of owned companies covering fabrication, cinematic production, digital marketing and print." },
+    { "title": "A network of companies and partners", "body": "Leading partners specialised in brand and digital marketing, alongside sales and community partners." },
+    { "title": "Studio and production facilities", "body": "A professional multi-purpose production studio of 300 m², equipped with current technical systems." }
+  ] },
+  "verification": "profile",
+  "source": "p. 11"
+}

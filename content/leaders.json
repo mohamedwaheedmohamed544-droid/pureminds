@@ -1,0 +1,43 @@
+{
+  "ar": {
+    "items": [
+      {
+        "id": "alsulaim",
+        "name": "عبدالله السليم",
+        "title": "رئيس مجلس الإدارة",
+        "photo": "/media/leader-alsulaim.webp",
+        "bio": null,
+        "verification": "conflict"
+      },
+      {
+        "id": "zaiter",
+        "name": "محمد خير زعيتر",
+        "title": "الرئيس التنفيذي",
+        "photo": "/media/leader-zaiter.webp",
+        "bio": null,
+        "verification": "profile"
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "id": "alsulaim",
+        "name": "Abdullah Al-Sulaim",
+        "title": "Chairman of the Board",
+        "photo": "/media/leader-alsulaim.webp",
+        "bio": null,
+        "verification": "conflict"
+      },
+      {
+        "id": "zaiter",
+        "name": "Mohammad Khair Zaiter",
+        "title": "Chief Executive Officer",
+        "photo": "/media/leader-zaiter.webp",
+        "bio": null,
+        "verification": "profile"
+      }
+    ]
+  },
+  "notes": "Bios in the profile are Lorem Ipsum and are withheld. p. 5 titles Abdullah Al-Sulaim 'Chairman'; p. 95 titles him 'General Manager'. English name spellings need confirmation."
+}

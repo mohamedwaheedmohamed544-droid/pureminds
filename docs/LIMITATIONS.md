@@ -1,0 +1,14 @@
+# Limitations and Open Items
+
+1. **Content is profile-derived and partly unverified.** 32 projects come from photo captions only; no scopes (except GOSH7), challenges or outcomes exist, so case studies show title, facts and galleries only. See `CONTENT-VERIFICATION.md`.
+2. **No video.** No footage was supplied. Hover "previews" cross-fade cover → collage instead of playing video; the 30% "cinematic video" share of the brief cannot be met until footage arrives. A video player with independent audio controls should be added with the first clip.
+3. **Imagery quality.** Gallery images are the profile's flattened 1920×1080 collages with captions baked in; leader portraits are small crops. Originals are needed for a premium result.
+4. **3D is procedural, not modelled.** All formations are generated particle geometry (fast, original, small). There are no GLB models, so no Draco/Meshopt or texture-compression pipeline was needed yet; the studio "tour" is a labelled conceptual visualisation, not a virtual tour (no 360° imagery supplied).
+5. **Benchmark study not performed by live browsing.** The ten reference studios were not opened and analysed in this session; the design draws on general knowledge of their published work. No design, code or assets were copied.
+6. **Testing gaps.** Only Chromium was automated, using software WebGL. Safari/Firefox, real GPUs and phones, and manual screen-reader passes remain. Field INP is unmeasured (lab TBT 380–610 ms on throttled mobile).
+7. **CMS needs credentials.** Decap is configured with a placeholder repository and works locally (`npx decap-server`); production login requires an OAuth app and repo access. Insights, Careers and legal texts are not yet CMS collections.
+8. **Leads.** Delivery is disabled by design until authorised; attachments are validated but their bytes are not stored. No email notification is sent.
+9. **Static preview.** The preview build has no server: forms run in a clearly labelled preview mode and no data leaves the browser.
+10. **Arabic copy.** Profile Arabic is used verbatim where available; UI and some section copy was written by the web team and needs native brand-voice review, as does all English copy and the proposed Arabic rendering of the brand statement.
+11. **Logo.** Only a raster wordmark was available; the white version is a programmatic recolour. An official SVG lockup is needed.
+12. **Skills.** The ui-ux-pro-max search script is not installed here (checklist applied manually). Lottie, anime.js and component-library skills were intentionally not used to avoid redundant animation runtimes.

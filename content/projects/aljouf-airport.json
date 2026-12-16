@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "aljouf-airport",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": {
+      "ar": "الجوف",
+      "en": "Al-Jouf"
+    },
+    "cover": "/media/aljouf-airport.webp",
+    "gallery": [
+      "/media/collage/p40.webp"
+    ],
+    "featured": false,
+    "order": 11,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      40
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل تدشين مطار الجوف الدولي الجديد",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "aljouf-airport",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": {
+      "ar": "الجوف",
+      "en": "Al-Jouf"
+    },
+    "cover": "/media/aljouf-airport.webp",
+    "gallery": [
+      "/media/collage/p40.webp"
+    ],
+    "featured": false,
+    "order": 11,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      40
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Inauguration of the New Al-Jouf International Airport",
+    "client": null,
+    "scope": []
+  }
+}

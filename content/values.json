@@ -1,0 +1,164 @@
+{
+  "ar": {
+    "items": [
+      {
+        "id": "comprehensiveness",
+        "name": "الشمولية",
+        "color": "cyan",
+        "metrics": [
+          [
+            "7+",
+            "شمولية الخدمات"
+          ],
+          [
+            "35+ سنة",
+            "شمولية الخبرات والمعارف"
+          ],
+          [
+            "7+",
+            "الخبرة في التسويق الإعلاني"
+          ]
+        ]
+      },
+      {
+        "id": "passion",
+        "name": "الشغف",
+        "color": "amber",
+        "metrics": [
+          [
+            "24/7",
+            "خدمة على مدار الساعة"
+          ],
+          [
+            "90%",
+            "كوادر وطنية"
+          ],
+          [
+            "45+",
+            "تواجد عالمي"
+          ]
+        ]
+      },
+      {
+        "id": "sustainability",
+        "name": "الاستدامة",
+        "color": "orange",
+        "metrics": [
+          [
+            "120+",
+            "شريك نجاح"
+          ],
+          [
+            "275+",
+            "موظف"
+          ],
+          [
+            "42+",
+            "برنامج مستدام"
+          ]
+        ]
+      },
+      {
+        "id": "partnership",
+        "name": "الشراكة",
+        "color": "teal",
+        "metrics": [
+          [
+            "50+",
+            "متدرب (أكاديمية الترفيه)"
+          ],
+          [
+            "25+",
+            "شريك مبيعات"
+          ],
+          [
+            "3000 م²",
+            "صيانة لشاشات P1–P2"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "id": "comprehensiveness",
+        "name": "Comprehensiveness",
+        "color": "cyan",
+        "metrics": [
+          [
+            "7+",
+            "Service lines"
+          ],
+          [
+            "35+ yrs",
+            "Combined expertise"
+          ],
+          [
+            "7+",
+            "Years in advertising"
+          ]
+        ]
+      },
+      {
+        "id": "passion",
+        "name": "Passion",
+        "color": "amber",
+        "metrics": [
+          [
+            "24/7",
+            "Round-the-clock service"
+          ],
+          [
+            "90%",
+            "Saudi talent"
+          ],
+          [
+            "45+",
+            "Global presence"
+          ]
+        ]
+      },
+      {
+        "id": "sustainability",
+        "name": "Sustainability",
+        "color": "orange",
+        "metrics": [
+          [
+            "120+",
+            "Success partners"
+          ],
+          [
+            "275+",
+            "Employees"
+          ],
+          [
+            "42+",
+            "Sustainable programmes"
+          ]
+        ]
+      },
+      {
+        "id": "partnership",
+        "name": "Partnership",
+        "color": "teal",
+        "metrics": [
+          [
+            "50+",
+            "Trainees (Entertainment Academy)"
+          ],
+          [
+            "25+",
+            "Sales partners"
+          ],
+          [
+            "3,000 m²",
+            "P1–P2 screen maintenance"
+          ]
+        ]
+      }
+    ]
+  },
+  "verification": "profile",
+  "notes": "Metrics as printed on p. 9. '45+ global presence' and '35+ years' need definition before publication; p. 12 lists 10 countries."
+}

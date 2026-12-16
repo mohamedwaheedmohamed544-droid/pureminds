@@ -1,0 +1,68 @@
+{
+  "ar": {
+    "slug": "expo-2025-osaka",
+    "category": "exhibitions-booths",
+    "sector": "government",
+    "year": 2025,
+    "location": {
+      "ar": "أوساكا، اليابان",
+      "en": "Osaka, Japan"
+    },
+    "cover": "/media/expo-osaka-1.webp",
+    "gallery": [
+      "/media/collage/p52.webp",
+      "/media/collage/p53.webp"
+    ],
+    "featured": true,
+    "order": 2,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      52,
+      53
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "إكسبو 2025 أوساكا",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "expo-2025-osaka",
+    "category": "exhibitions-booths",
+    "sector": "government",
+    "year": 2025,
+    "location": {
+      "ar": "أوساكا، اليابان",
+      "en": "Osaka, Japan"
+    },
+    "cover": "/media/expo-osaka-1.webp",
+    "gallery": [
+      "/media/collage/p52.webp",
+      "/media/collage/p53.webp"
+    ],
+    "featured": true,
+    "order": 2,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      52,
+      53
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Expo 2025 Osaka",
+    "client": null,
+    "scope": []
+  }
+}

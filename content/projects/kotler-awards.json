@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "kotler-awards",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/kotler-awards.webp",
+    "gallery": [
+      "/media/collage/p56.webp"
+    ],
+    "featured": false,
+    "order": 23,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      56
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل جوائز كوتلر",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "kotler-awards",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/kotler-awards.webp",
+    "gallery": [
+      "/media/collage/p56.webp"
+    ],
+    "featured": false,
+    "order": 23,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      56
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Kotler Awards Ceremony",
+    "client": null,
+    "scope": []
+  }
+}

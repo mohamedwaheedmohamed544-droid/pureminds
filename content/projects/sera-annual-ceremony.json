@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "sera-annual-ceremony",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-annual.webp",
+    "gallery": [
+      "/media/collage/p50.webp"
+    ],
+    "featured": false,
+    "order": 20,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      50
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "الحفل السنوي — الهيئة السعودية لتنظيم الكهرباء",
+    "client": "الهيئة السعودية لتنظيم الكهرباء",
+    "scope": []
+  },
+  "en": {
+    "slug": "sera-annual-ceremony",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sera-annual.webp",
+    "gallery": [
+      "/media/collage/p50.webp"
+    ],
+    "featured": false,
+    "order": 20,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      50
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Annual Ceremony — Saudi Electricity Regulatory Authority",
+    "client": "Saudi Electricity Regulatory Authority",
+    "scope": []
+  }
+}

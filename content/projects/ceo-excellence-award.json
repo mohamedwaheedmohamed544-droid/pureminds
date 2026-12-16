@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "ceo-excellence-award",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/ceo-award.webp",
+    "gallery": [
+      "/media/collage/p36.webp"
+    ],
+    "featured": false,
+    "order": 12,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      36
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل جائزة التميز CEO",
+    "client": "السعودية للطاقة",
+    "scope": []
+  },
+  "en": {
+    "slug": "ceo-excellence-award",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/ceo-award.webp",
+    "gallery": [
+      "/media/collage/p36.webp"
+    ],
+    "featured": false,
+    "order": 12,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      36
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "CEO Excellence Award Ceremony",
+    "client": "As captioned: “السعودية للطاقة”",
+    "scope": []
+  }
+}

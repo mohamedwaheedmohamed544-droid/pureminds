@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "waste-management-investment-forum",
+    "category": "conferences-events",
+    "sector": "industry",
+    "year": null,
+    "location": null,
+    "cover": "/media/mwan-forum.webp",
+    "gallery": [
+      "/media/collage/p61.webp"
+    ],
+    "featured": false,
+    "order": 28,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      61
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "ملتقى الاستثمار في قطاع إدارة النفايات",
+    "client": "المركز الوطني لإدارة النفايات (موان)",
+    "scope": []
+  },
+  "en": {
+    "slug": "waste-management-investment-forum",
+    "category": "conferences-events",
+    "sector": "industry",
+    "year": null,
+    "location": null,
+    "cover": "/media/mwan-forum.webp",
+    "gallery": [
+      "/media/collage/p61.webp"
+    ],
+    "featured": false,
+    "order": 28,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      61
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Investment Forum in the Waste Management Sector",
+    "client": "National Center for Waste Management (MWAN)",
+    "scope": []
+  }
+}

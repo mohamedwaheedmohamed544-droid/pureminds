@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "gasgi-eid-celebration",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/gasgi-eid.webp",
+    "gallery": [
+      "/media/collage/p63.webp"
+    ],
+    "featured": false,
+    "order": 30,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      63
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل معايدة منسوبي الجيومكانية بمناسبة عيد الفطر المبارك",
+    "client": "الهيئة العامة للمساحة والمعلومات الجيومكانية",
+    "scope": []
+  },
+  "en": {
+    "slug": "gasgi-eid-celebration",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/gasgi-eid.webp",
+    "gallery": [
+      "/media/collage/p63.webp"
+    ],
+    "featured": false,
+    "order": 30,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      63
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Eid Al-Fitr Staff Celebration — GASGI",
+    "client": "General Authority for Survey and Geospatial Information",
+    "scope": []
+  }
+}

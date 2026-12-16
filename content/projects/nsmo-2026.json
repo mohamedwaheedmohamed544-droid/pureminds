@@ -1,0 +1,62 @@
+{
+  "ar": {
+    "slug": "nsmo-2026",
+    "category": "conferences-events",
+    "sector": "education",
+    "year": 2026,
+    "location": null,
+    "cover": "/media/nsmo-2026.webp",
+    "gallery": [
+      "/media/collage/p37.webp",
+      "/media/collage/p38.webp"
+    ],
+    "featured": false,
+    "order": 13,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      37,
+      38
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "أولمبياد العلوم والرياضيات الوطني (نسمو 2026)",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "nsmo-2026",
+    "category": "conferences-events",
+    "sector": "education",
+    "year": 2026,
+    "location": null,
+    "cover": "/media/nsmo-2026.webp",
+    "gallery": [
+      "/media/collage/p37.webp",
+      "/media/collage/p38.webp"
+    ],
+    "featured": false,
+    "order": 13,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      37,
+      38
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "National Science & Mathematics Olympiad (NSMO 2026)",
+    "client": null,
+    "scope": []
+  }
+}

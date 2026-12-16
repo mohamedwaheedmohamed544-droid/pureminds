@@ -1,0 +1,68 @@
+{
+  "ar": {
+    "slug": "taif-airport-terminal",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": {
+      "ar": "الطائف",
+      "en": "Taif"
+    },
+    "cover": "/media/taif-airport.webp",
+    "gallery": [
+      "/media/collage/p47.webp",
+      "/media/collage/p48.webp"
+    ],
+    "featured": true,
+    "order": 9,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      47,
+      48
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل تدشين الصالة الإضافية بمطار الطائف الدولي",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "taif-airport-terminal",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": {
+      "ar": "الطائف",
+      "en": "Taif"
+    },
+    "cover": "/media/taif-airport.webp",
+    "gallery": [
+      "/media/collage/p47.webp",
+      "/media/collage/p48.webp"
+    ],
+    "featured": true,
+    "order": 9,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      47,
+      48
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Inauguration of the Additional Terminal, Taif International Airport",
+    "client": null,
+    "scope": []
+  }
+}

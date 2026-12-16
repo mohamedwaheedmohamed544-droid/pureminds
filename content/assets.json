@@ -1,0 +1,130 @@
+{
+  "ar": {
+    "studio": {
+      "name": "استوديو بيورمايندز",
+      "desc": "استوديو إنتاج احترافي متعدد الاستخدامات، صُمم وفق أعلى المعايير التقنية والإبداعية لتقديم تجربة متكاملة للإنتاج الإعلامي، والفعاليات، وصناعة المحتوى، والبث المباشر.",
+      "area": "300 م² (20م × 15م)",
+      "specs": [
+        "شاشة عرض رقمية متطورة (Video Wall)",
+        "نظام تعليق وممرات سقفية احترافية (Grid System)",
+        "أنظمة صوت احترافية (Professional Audio Systems)",
+        "تجهيزات وتقنيات تفاعلية للفعاليات والمعارض والمؤتمرات"
+      ]
+    },
+    "units": [
+      {
+        "id": "pure-daily",
+        "name": "PURE DAILY",
+        "desc": "وحدات متخصصة في إنتاج المحتوى الإعلامي اليومي وصناعة المحتوى الرقمي، تعنى بتوثيق الأحداث والفعاليات بأسلوب إبداعي، وتحويلها إلى فيديوهات احترافية وإنتاج أفلام وثائقية عالية الجودة.",
+        "features": [
+          "المونتاج الاحترافي عبر وحدات مونتاج احترافية متعددة",
+          "التصوير الجوي بالدرون",
+          "التغطيات المصورة: فوتوغرافي + فيديو",
+          "التصوير الفوتوغرافي الاحترافي",
+          "الموشن جرافيك ثنائي وثلاثي الأبعاد"
+        ]
+      },
+      {
+        "id": "pure-post",
+        "name": "PURE POST",
+        "desc": "حلول متكاملة في مرحلة ما بعد الإنتاج، تشمل المونتاج والمعالجة البصرية والصوتية، وتصحيح الألوان، والمؤثرات البصرية المتقدمة، وفق أعلى المعايير العالمية.",
+        "features": []
+      },
+      {
+        "id": "pure-sound",
+        "name": "pure Sound",
+        "desc": "استديو تسجيل الصوت",
+        "features": []
+      },
+      {
+        "id": "pure-color-stage",
+        "name": "pure Color Stage",
+        "desc": "أعمال المونتاج وتصحيح الألوان",
+        "features": []
+      },
+      {
+        "id": "pure-score",
+        "name": "pure Score",
+        "desc": "استديو العزف والتلحين الموسيقي، وعرض الموسيقى التصويرية والمؤثرات السينمائية",
+        "features": []
+      },
+      {
+        "id": "pure-fx",
+        "name": "pure FX",
+        "desc": "وحدة المؤثرات والخدع البصرية (D3، VFX، Animation)",
+        "features": []
+      },
+      {
+        "id": "pure-ai-lab",
+        "name": "pure AI Lab",
+        "desc": "مختبر الذكاء الاصطناعي الإبداعي",
+        "features": []
+      }
+    ]
+  },
+  "en": {
+    "studio": {
+      "name": "PureMinds Studio",
+      "desc": "A professional multi-purpose production studio, built to high technical and creative standards for media production, events, content creation and live broadcast.",
+      "area": "300 m² (20 m × 15 m)",
+      "specs": [
+        "Advanced digital display (video wall)",
+        "Professional rigging grid and catwalks",
+        "Professional audio systems",
+        "Interactive technology for events, exhibitions and conferences"
+      ]
+    },
+    "units": [
+      {
+        "id": "pure-daily",
+        "name": "PURE DAILY",
+        "desc": "Units dedicated to daily media and digital content — documenting events creatively and turning them into professional films and high-quality documentaries.",
+        "features": [
+          "Professional editing across multiple edit suites",
+          "Aerial drone filming",
+          "Photo and video coverage",
+          "Professional photography",
+          "2D and 3D motion graphics"
+        ]
+      },
+      {
+        "id": "pure-post",
+        "name": "PURE POST",
+        "desc": "End-to-end post-production: editing, picture and sound finishing, colour grading and advanced visual effects to international standards.",
+        "features": []
+      },
+      {
+        "id": "pure-sound",
+        "name": "pure Sound",
+        "desc": "Sound recording studio",
+        "features": []
+      },
+      {
+        "id": "pure-color-stage",
+        "name": "pure Color Stage",
+        "desc": "Editing and colour grading",
+        "features": []
+      },
+      {
+        "id": "pure-score",
+        "name": "pure Score",
+        "desc": "Music performance and composition studio; film score and cinematic effects",
+        "features": []
+      },
+      {
+        "id": "pure-fx",
+        "name": "pure FX",
+        "desc": "Visual effects unit (D3, VFX, animation)",
+        "features": []
+      },
+      {
+        "id": "pure-ai-lab",
+        "name": "pure AI Lab",
+        "desc": "Creative artificial-intelligence lab",
+        "features": []
+      }
+    ]
+  },
+  "verification": "profile",
+  "source": "pp. 18–24. Studio specification photos on pp. 18 & 20 appear to be illustrative/stock and are NOT used on the site until confirmed."
+}

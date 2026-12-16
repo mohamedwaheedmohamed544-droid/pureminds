@@ -1,0 +1,120 @@
+{
+  "ar": {
+    "items": [
+      {
+        "slug": "events",
+        "world": "01",
+        "color": "amber",
+        "scene": "events",
+        "cover": "/media/gosh7-cover.webp",
+        "name": "المعارض والمؤتمرات والفعاليات",
+        "short": "تصميم وتنفيذ",
+        "kicker": "من التخطيط والتصميم إلى التشغيل الكامل للحدث",
+        "intro": "إدارة المعارض والمؤتمرات والفعاليات عبر منظومة متكاملة تبدأ بتخطيط المشاركة وتصميم تجربة الزائر، وتمتد إلى تصميم الأجنحة والمنصات والتجهيزات التقنية، وصولًا إلى التشغيل الميداني وإدارة الضيوف والخدمات اللوجستية والتوثيق؛ بما يضمن تجربة متماسكة في جميع تفاصيلها.",
+        "services": [
+          "تخطيط وتصميم وتنفيذ المعارض والأجنحة ومناطق التجربة",
+          "تنظيم المؤتمرات والمنتديات والفعاليات الحكومية والمؤسسية",
+          "الشاشات وأنظمة الصوت والإضاءة والحلول التفاعلية",
+          "الحلول التفاعلية والتجارب الغامرة",
+          "التشغيل الميداني وإدارة الضيوف والخدمات اللوجستية",
+          "إدارة الجودة والسلامة وفرق العمل"
+        ],
+        "closing": "حضور يعكس الهوية، وتجربة تنسج تفاصيلها من لحظة الوصول حتى ختام الحدث."
+      },
+      {
+        "slug": "campaigns",
+        "world": "02",
+        "color": "cyan",
+        "scene": "campaigns",
+        "cover": "/media/sera-consumer.webp",
+        "name": "الحملات والمراكز الإعلامية",
+        "short": "اتصال وحملات",
+        "kicker": "حضور إعلامي يبدأ برسالة واضحة ويستمر بالأثر",
+        "intro": "نبني الحضور انطلاقًا من فهم الأهداف والجمهور المستهدف، ثم نطوّر الرسائل والمحتوى، ونختار القنوات المناسبة، وندير الظهور الإعلامي والرقمي بما يعزز الوصول ويمنح كل حملة حضورًا متسقًا ومؤثرًا.",
+        "services": [
+          "الحملات الإعلانية والتسويقية: تطوير المفاهيم الإبداعية وصناعة المحتوى، ثم إدارة الحملات عبر القنوات الرقمية والتقليدية وصولًا إلى قياس التفاعل والأثر",
+          "الإعلام والتسويق الرقمي وإدارة المنصات: إدارة المنصات والحسابات الرقمية، والإعلانات المدفوعة، والتعاون مع المؤثرين، إلى جانب الرصد والتحليل وصناعة المحتوى اليومي",
+          "المراكز الإعلامية والعلاقات العامة: إدارة التغطيات الإعلامية والتنسيق الصحفي والتواصل المؤسسي، وتوثيق الحضور من خلال المحتوى والتقارير الإعلامية الختامية"
+        ],
+        "closing": ""
+      },
+      {
+        "slug": "production",
+        "world": "03",
+        "color": "teal",
+        "scene": "production",
+        "cover": "/media/studio-stage.webp",
+        "name": "الإنتاج والحلول الإبداعية",
+        "short": "إنتاج وإبداع",
+        "kicker": "قدرات تحوّل الفكرة إلى محتوى وتجربة",
+        "intro": "تجمع بيورمايندز بين الفكر الإبداعي والقدرات الإنتاجية لصناعة محتوى وتجارب بصرية تعبر عن الفكرة وتمنحها حضورها؛ من المفهوم والهوية والسرد البصري، إلى الفيلم والمحتوى الرقمي والتجارب التفاعلية.",
+        "services": [
+          "الإنتاج الإعلامي والسينمائي والبث: إنتاج الإعلانات والأفلام والبرامج والبودكاست، والتصوير الاحترافي والبث المباشر، وصولًا إلى المونتاج ومراحل ما بعد الإنتاج",
+          "الأفكار الإبداعية وصناعة المحتوى: تطوير المفاهيم والهويات والسرد البصري، وتصميم المحتوى التسويقي والرقمي والتجارب التفاعلية بما يخدم رسالة المشروع وهويته",
+          "الحلول الإبداعية والتجارب التفاعلية: تصميم حلول بصرية ورقمية وتفاعلية تربط المحتوى بالتقنية، وتمنح الجمهور تجربة أكثر حضورًا وتفاعلًا"
+        ],
+        "closing": ""
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "slug": "events",
+        "world": "01",
+        "color": "amber",
+        "scene": "events",
+        "cover": "/media/gosh7-cover.webp",
+        "name": "Exhibitions, Conferences & Events",
+        "short": "Events & Experiences",
+        "kicker": "From planning and design to full event operation",
+        "intro": "We manage exhibitions, conferences and events through an integrated system: participation planning and visitor-experience design, through pavilion, stage and technical design, to on-ground operations, guest management, logistics and documentation — so every detail of the experience holds together.",
+        "services": [
+          "Planning, design and build of exhibitions, pavilions and experience zones",
+          "Government and corporate conferences, forums and events",
+          "Screens, audio, lighting and interactive systems",
+          "Interactive solutions and immersive experiences",
+          "On-ground operations, guest management and logistics",
+          "Quality, safety and workforce management"
+        ],
+        "closing": "A presence that reflects identity — an experience woven from the moment of arrival to the final close."
+      },
+      {
+        "slug": "campaigns",
+        "world": "02",
+        "color": "cyan",
+        "scene": "campaigns",
+        "cover": "/media/sera-consumer.webp",
+        "name": "Campaigns & Media Centers",
+        "short": "Communications & Campaigns",
+        "kicker": "Media presence that starts with a clear message and lasts through impact",
+        "intro": "We build presence from a clear understanding of objectives and audiences — then develop messages and content, choose the right channels and run media and digital visibility that extends reach and gives every campaign a consistent, effective presence.",
+        "services": [
+          "Advertising & marketing campaigns: creative concepts and content, run across digital and traditional channels through to measuring engagement and impact",
+          "Digital media & platform management: platforms and accounts, paid media, influencer collaboration, monitoring, analysis and daily content",
+          "Media centers & public relations: media coverage, press coordination and corporate communication, documented through content and closing media reports"
+        ],
+        "closing": ""
+      },
+      {
+        "slug": "production",
+        "world": "03",
+        "color": "teal",
+        "scene": "production",
+        "cover": "/media/studio-stage.webp",
+        "name": "Production & Creative Solutions",
+        "short": "Production & Creative",
+        "kicker": "Capabilities that turn an idea into content and experience",
+        "intro": "PureMinds combines creative thinking with production capability to make content and visual experiences that express an idea and give it presence — from concept, identity and visual storytelling to film, digital content and interactive experiences.",
+        "services": [
+          "Media, cinematic production & broadcast: commercials, films, programmes and podcasts; professional filming and live broadcast; editing and post-production",
+          "Creative concepts & content: concepts, identities and visual storytelling; marketing, digital and interactive content that serves the project's message and identity",
+          "Creative solutions & interactive experiences: visual, digital and interactive solutions that connect content with technology for a more engaged audience"
+        ],
+        "closing": ""
+      }
+    ]
+  },
+  "verification": "profile",
+  "source": "pp. 14–17"
+}

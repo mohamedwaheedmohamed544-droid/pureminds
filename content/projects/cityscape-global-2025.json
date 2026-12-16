@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "cityscape-global-2025",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": 2025,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/cityscape-2025.webp",
+    "gallery": [
+      "/media/collage/p51.webp"
+    ],
+    "featured": true,
+    "order": 7,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      51
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "سيتي سكيب العالمي 2025",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "cityscape-global-2025",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": 2025,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/cityscape-2025.webp",
+    "gallery": [
+      "/media/collage/p51.webp"
+    ],
+    "featured": true,
+    "order": 7,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      51
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Cityscape Global 2025",
+    "client": null,
+    "scope": []
+  }
+}

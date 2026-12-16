@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "win-istanbul-saudi-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": null,
+    "location": {
+      "ar": "إسطنبول، تركيا",
+      "en": "Istanbul, Türkiye"
+    },
+    "cover": "/media/win-hannover.webp",
+    "gallery": [
+      "/media/collage/p69.webp"
+    ],
+    "featured": true,
+    "order": 4,
+    "published": true,
+    "verification": "conflict",
+    "sourcePages": [
+      69
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "مشاركة المملكة في معرض هانوفر ميسي «عالم الصناعة» — إسطنبول",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "win-istanbul-saudi-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "industry",
+    "year": null,
+    "location": {
+      "ar": "إسطنبول، تركيا",
+      "en": "Istanbul, Türkiye"
+    },
+    "cover": "/media/win-hannover.webp",
+    "gallery": [
+      "/media/collage/p69.webp"
+    ],
+    "featured": true,
+    "order": 4,
+    "published": true,
+    "verification": "conflict",
+    "sourcePages": [
+      69
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Saudi participation at Hannover Messe 'World of Industry' — Istanbul",
+    "client": null,
+    "scope": []
+  }
+}

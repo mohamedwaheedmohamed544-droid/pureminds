@@ -1,0 +1,64 @@
+{
+  "ar": {
+    "slug": "world-defense-show-2024",
+    "category": "exhibitions-booths",
+    "sector": "defense",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/wds-2024.webp",
+    "gallery": [
+      "/media/collage/p72.webp"
+    ],
+    "featured": true,
+    "order": 5,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      72
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "معرض الدفاع العالمي 2024",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "world-defense-show-2024",
+    "category": "exhibitions-booths",
+    "sector": "defense",
+    "year": 2024,
+    "location": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "cover": "/media/wds-2024.webp",
+    "gallery": [
+      "/media/collage/p72.webp"
+    ],
+    "featured": true,
+    "order": 5,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      72
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "World Defense Show 2024",
+    "client": null,
+    "scope": []
+  }
+}

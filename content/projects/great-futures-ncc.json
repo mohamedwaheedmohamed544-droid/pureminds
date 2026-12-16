@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "great-futures-ncc",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/ncc-great-future.webp",
+    "gallery": [
+      "/media/collage/p57.webp"
+    ],
+    "featured": false,
+    "order": 24,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      57
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Great Futures | المركز الوطني للتنافسية",
+    "client": "المركز الوطني للتنافسية",
+    "scope": []
+  },
+  "en": {
+    "slug": "great-futures-ncc",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/ncc-great-future.webp",
+    "gallery": [
+      "/media/collage/p57.webp"
+    ],
+    "featured": false,
+    "order": 24,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      57
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Great Futures | National Competitiveness Center",
+    "client": "National Competitiveness Center",
+    "scope": []
+  }
+}

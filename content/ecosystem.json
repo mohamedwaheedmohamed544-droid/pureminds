@@ -1,0 +1,148 @@
+{
+  "ar": {
+    "items": [
+      {
+        "slug": "globalmind",
+        "relation": "owned",
+        "caps": [
+          "events"
+        ],
+        "name": "GlobalMind",
+        "role": "التصنيع",
+        "desc": "تصنيع الأجنحة والمعارض والمنصات، الديكورات، الأكريليك، النجارة والحدادة، القص والتشكيل CNC.",
+        "relationLabel": "مملوكة"
+      },
+      {
+        "slug": "dv-advertising",
+        "relation": "owned",
+        "caps": [
+          "production"
+        ],
+        "name": "dv Advertising Agency",
+        "role": "الإنتاج المرئي",
+        "desc": "إنتاج الأفلام والتلفزيون، التصوير السينمائي والإخراج، الإعلانات التجارية والأفلام الوثائقية.",
+        "relationLabel": "مملوكة"
+      },
+      {
+        "slug": "wordup",
+        "relation": "partner",
+        "caps": [
+          "campaigns",
+          "production"
+        ],
+        "name": "WordUp Creative Studio",
+        "role": "الإبداع والهوية",
+        "desc": "المفاهيم الإبداعية، التوجيه الفني في الحملات الإعلانية، الهوية البصرية والعلامات التجارية.",
+        "relationLabel": "شريك"
+      },
+      {
+        "slug": "heron",
+        "relation": "owned",
+        "caps": [
+          "campaigns"
+        ],
+        "name": "Heron",
+        "role": "التسويق الرقمي",
+        "desc": "التسويق الرقمي وإدارة الإعلانات الممولة، العلاقات العامة، استراتيجية الاتصال وبناء الهوية.",
+        "relationLabel": "مملوكة"
+      },
+      {
+        "slug": "kees",
+        "relation": "owned",
+        "caps": [
+          "events",
+          "campaigns"
+        ],
+        "name": "Kees",
+        "role": "الطباعة",
+        "desc": "حلول الطباعة الرقمية والأوفست، البنرات واللوحات الإرشادية، التغليف والمطبوعات الدعائية.",
+        "relationLabel": "مملوكة"
+      },
+      {
+        "slug": "think",
+        "relation": "partner",
+        "caps": [
+          "campaigns"
+        ],
+        "name": "Think",
+        "role": "العلامة والتسويق",
+        "desc": "بناء هوية العلامة التجارية، الإعلان، التسويق الرقمي والتقليدي، إدارة وسائل التواصل الاجتماعي.",
+        "relationLabel": "شريك"
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "slug": "globalmind",
+        "relation": "owned",
+        "caps": [
+          "events"
+        ],
+        "name": "GlobalMind",
+        "role": "Fabrication",
+        "desc": "Fabrication of pavilions, exhibitions and stages; set décor, acrylic, carpentry and metalwork; CNC cutting and forming.",
+        "relationLabel": "Owned company"
+      },
+      {
+        "slug": "dv-advertising",
+        "relation": "owned",
+        "caps": [
+          "production"
+        ],
+        "name": "dv Advertising Agency",
+        "role": "Film & TV production",
+        "desc": "Film and television production, cinematography and directing, commercials and documentaries.",
+        "relationLabel": "Owned company"
+      },
+      {
+        "slug": "wordup",
+        "relation": "partner",
+        "caps": [
+          "campaigns",
+          "production"
+        ],
+        "name": "WordUp Creative Studio",
+        "role": "Creative & identity",
+        "desc": "Creative concepts, art direction for advertising campaigns, visual identity and brands.",
+        "relationLabel": "Partner"
+      },
+      {
+        "slug": "heron",
+        "relation": "owned",
+        "caps": [
+          "campaigns"
+        ],
+        "name": "Heron",
+        "role": "Digital marketing",
+        "desc": "Digital marketing and paid-media management, public relations, communication strategy and identity building.",
+        "relationLabel": "Owned company"
+      },
+      {
+        "slug": "kees",
+        "relation": "owned",
+        "caps": [
+          "events",
+          "campaigns"
+        ],
+        "name": "Kees",
+        "role": "Print",
+        "desc": "Digital and offset print, banners and wayfinding signage, packaging and promotional print.",
+        "relationLabel": "Owned company"
+      },
+      {
+        "slug": "think",
+        "relation": "partner",
+        "caps": [
+          "campaigns"
+        ],
+        "name": "Think",
+        "role": "Brand & marketing",
+        "desc": "Brand identity building, advertising, digital and traditional marketing, social media management.",
+        "relationLabel": "Partner"
+      }
+    ]
+  },
+  "verification": "profile",
+  "source": "p. 7 — labels 'مملوكة' (owned) and 'شريك' (partner) as printed. Ownership structure and logos to be confirmed by PureMinds."
+}

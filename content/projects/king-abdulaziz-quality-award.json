@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "king-abdulaziz-quality-award",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/kaqa.webp",
+    "gallery": [
+      "/media/collage/p41.webp"
+    ],
+    "featured": true,
+    "order": 6,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      41
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "جائزة الملك عبدالعزيز للجودة",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "king-abdulaziz-quality-award",
+    "category": "conferences-events",
+    "sector": "government",
+    "year": null,
+    "location": null,
+    "cover": "/media/kaqa.webp",
+    "gallery": [
+      "/media/collage/p41.webp"
+    ],
+    "featured": true,
+    "order": 6,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      41
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "King Abdulaziz Quality Award",
+    "client": null,
+    "scope": []
+  }
+}

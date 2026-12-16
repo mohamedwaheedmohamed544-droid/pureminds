@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "argpf",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/argpf.webp",
+    "gallery": [
+      "/media/collage/p42.webp"
+    ],
+    "featured": false,
+    "order": 15,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      42
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "منتدى برامج الضمان العربي والإقليمي",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "argpf",
+    "category": "conferences-events",
+    "sector": "economy",
+    "year": null,
+    "location": null,
+    "cover": "/media/argpf.webp",
+    "gallery": [
+      "/media/collage/p42.webp"
+    ],
+    "featured": false,
+    "order": 15,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      42
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Arab & Regional Guarantee Programs Forum (ARGPF)",
+    "client": null,
+    "scope": []
+  }
+}

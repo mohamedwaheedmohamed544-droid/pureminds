@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "special-integrated-logistics-zone",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": null,
+    "cover": "/media/silz-launch.webp",
+    "gallery": [
+      "/media/collage/p62.webp"
+    ],
+    "featured": false,
+    "order": 29,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      62
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "حفل تدشين المنطقة اللوجستية المتكاملة",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "special-integrated-logistics-zone",
+    "category": "conferences-events",
+    "sector": "aviation",
+    "year": null,
+    "location": null,
+    "cover": "/media/silz-launch.webp",
+    "gallery": [
+      "/media/collage/p62.webp"
+    ],
+    "featured": false,
+    "order": 29,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      62
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Special Integrated Logistics Zone Launch",
+    "client": null,
+    "scope": []
+  }
+}

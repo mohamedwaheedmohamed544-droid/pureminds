@@ -1,0 +1,68 @@
+{
+  "ar": {
+    "slug": "cop29-saudi-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "energy",
+    "year": 2024,
+    "location": {
+      "ar": "باكو، أذربيجان",
+      "en": "Baku, Azerbaijan"
+    },
+    "cover": "/media/cop29.webp",
+    "gallery": [
+      "/media/collage/p70.webp",
+      "/media/collage/p71.webp"
+    ],
+    "featured": true,
+    "order": 3,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      70,
+      71
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "جناح المملكة في مؤتمر COP29 — مجال الطاقة المتجددة ومكافحة تغير المناخ",
+    "client": "وزارة الطاقة",
+    "scope": []
+  },
+  "en": {
+    "slug": "cop29-saudi-pavilion",
+    "category": "exhibitions-booths",
+    "sector": "energy",
+    "year": 2024,
+    "location": {
+      "ar": "باكو، أذربيجان",
+      "en": "Baku, Azerbaijan"
+    },
+    "cover": "/media/cop29.webp",
+    "gallery": [
+      "/media/collage/p70.webp",
+      "/media/collage/p71.webp"
+    ],
+    "featured": true,
+    "order": 3,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      70,
+      71
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Saudi Pavilion at COP29 — Renewable Energy & Climate Action",
+    "client": "Ministry of Energy",
+    "scope": []
+  }
+}

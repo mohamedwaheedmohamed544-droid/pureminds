@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "sec-cybersecurity",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sec-cyber.webp",
+    "gallery": [
+      "/media/collage/p60.webp"
+    ],
+    "featured": false,
+    "order": 27,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      60
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "مؤتمر الأمن السيبراني — الشركة السعودية للكهرباء",
+    "client": "الشركة السعودية للكهرباء",
+    "scope": []
+  },
+  "en": {
+    "slug": "sec-cybersecurity",
+    "category": "conferences-events",
+    "sector": "energy",
+    "year": null,
+    "location": null,
+    "cover": "/media/sec-cyber.webp",
+    "gallery": [
+      "/media/collage/p60.webp"
+    ],
+    "featured": false,
+    "order": 27,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      60
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Cybersecurity Event — Saudi Electricity Company",
+    "client": "Saudi Electricity Company",
+    "scope": []
+  }
+}

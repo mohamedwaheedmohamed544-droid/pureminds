@@ -1,0 +1,81 @@
+{
+  "ar": {
+    "items": [
+      {
+        "id": "gptw",
+        "name": "Great Place To Work — الخليج",
+        "detail": "شهادة بيئة عمل مميزة",
+        "date": "2026",
+        "verification": "conflict"
+      },
+      {
+        "id": "classification",
+        "name": "تصنيف الدرجة الأولى",
+        "detail": "BBB+ — وزارة البلديات والإسكان، تقييم فني 94",
+        "date": "22/08/2024",
+        "verification": "profile"
+      },
+      {
+        "id": "iso",
+        "name": "ISO 9001:2015",
+        "detail": "نظام إدارة الجودة لأنشطة الفعاليات والمعارض والإنتاج",
+        "date": "03/04/2026",
+        "verification": "profile"
+      },
+      {
+        "id": "local-content",
+        "name": "شهادة المحتوى المحلي",
+        "detail": "هيئة المحتوى المحلي والمشتريات الحكومية — 55.38%",
+        "date": "حتى 31/07/2027",
+        "verification": "profile"
+      },
+      {
+        "id": "kotler",
+        "name": "Kotler Awards 2025",
+        "detail": "الفائز بجائزة أفضل حملة تواصل (بابا يقول) إعلامي رقمي",
+        "date": "2025",
+        "verification": "profile"
+      }
+    ]
+  },
+  "en": {
+    "items": [
+      {
+        "id": "gptw",
+        "name": "Great Place To Work — GCC",
+        "detail": "Workplace certification",
+        "date": "2026",
+        "verification": "conflict"
+      },
+      {
+        "id": "classification",
+        "name": "First-Grade Classification",
+        "detail": "BBB+ — Ministry of Municipalities and Housing; technical score 94",
+        "date": "22/08/2024",
+        "verification": "profile"
+      },
+      {
+        "id": "iso",
+        "name": "ISO 9001:2015",
+        "detail": "Quality management system for events, exhibitions and production",
+        "date": "03/04/2026",
+        "verification": "profile"
+      },
+      {
+        "id": "local-content",
+        "name": "Local Content Certificate",
+        "detail": "Local Content & Government Procurement Authority — 55.38%",
+        "date": "Valid to 31/07/2027",
+        "verification": "profile"
+      },
+      {
+        "id": "kotler",
+        "name": "Kotler Awards 2025",
+        "detail": "Best communication campaign ('Baba Yaqool'), digital media",
+        "date": "2025",
+        "verification": "profile"
+      }
+    ]
+  },
+  "notes": "GPTW card is titled 'GCC 2024' but dated 2026 and the certificate image reads 2026 — confirm year and exact ranking before publication."
+}

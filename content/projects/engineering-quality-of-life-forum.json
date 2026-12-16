@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "slug": "engineering-quality-of-life-forum",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": 2024,
+    "location": null,
+    "cover": "/media/engineering-qol.webp",
+    "gallery": [
+      "/media/collage/p44.webp"
+    ],
+    "featured": false,
+    "order": 17,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      44
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "منتدى الهندسة وجودة الحياة 2024",
+    "client": null,
+    "scope": []
+  },
+  "en": {
+    "slug": "engineering-quality-of-life-forum",
+    "category": "conferences-events",
+    "sector": "urban",
+    "year": 2024,
+    "location": null,
+    "cover": "/media/engineering-qol.webp",
+    "gallery": [
+      "/media/collage/p44.webp"
+    ],
+    "featured": false,
+    "order": 17,
+    "published": true,
+    "verification": "caption",
+    "sourcePages": [
+      44
+    ],
+    "scopeKnown": false,
+    "challenge": null,
+    "objectives": null,
+    "approach": null,
+    "methodology": null,
+    "outcomes": null,
+    "video": null,
+    "title": "Engineering & Quality of Life Forum 2024",
+    "client": null,
+    "scope": []
+  }
+}
