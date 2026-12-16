@@ -1,0 +1,86 @@
+# Decap CMS — git-based CMS (no database, no running cost). Content is stored as bilingual JSON in /content.
+# Go-live: set backend.repo to the PureMinds repository and enable an auth provider (see docs/CMS.md).
+backend:
+  name: github
+  repo: pureminds/website   # TODO: confirm repository
+  branch: main
+# Local editing: run `npx decap-server` in the project root, then open /admin/
+local_backend: true
+publish_mode: editorial_workflow   # Draft → In review → Ready → Published
+media_folder: public/media/uploads
+public_folder: /media/uploads
+locale: en
+i18n:
+  structure: single_file
+  locales: [ar, en]
+  default_locale: ar
+
+collections:
+  - name: projects
+    label: Projects / Case studies
+    label_singular: Project
+    folder: content/projects
+    format: json
+    extension: json
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: slug
+    summary: "{{title}} — {{verification}}"
+    i18n: true
+    fields:
+      - { name: slug, label: Slug (URL), widget: string, i18n: duplicate, pattern: ['^[a-z0-9-]+$', 'lowercase letters, numbers and dashes'] }
+      - { name: published, label: Published, widget: boolean, default: false, i18n: duplicate }
+      - { name: featured, label: Featured on homepage, widget: boolean, default: false, i18n: duplicate }
+      - { name: order, label: Sort order, widget: number, default: 99, i18n: duplicate }
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: client, label: Client / organisation, widget: string, required: false, i18n: true }
+      - name: category
+        label: Category
+        widget: select
+        i18n: duplicate
+        options: [conferences-events, exhibitions-booths, strategy-consulting, advertising-campaigns, media-centers, marketing-designs, identities]
+      - name: sector
+        label: Sector
+        widget: select
+        i18n: duplicate
+        options: [energy, government, aviation, defense, industry, education, economy, urban, technology]
+      - { name: year, label: Year, widget: number, required: false, i18n: duplicate }
+      - name: location
+        label: Location
+        widget: object
+        required: false
+        i18n: duplicate
+        fields: [{ name: ar, label: Arabic, widget: string }, { name: en, label: English, widget: string }]
+      - { name: scope, label: Scope of services, widget: list, required: false, i18n: true }
+      - { name: challenge, label: Business challenge, widget: text, required: false, i18n: true }
+      - { name: objectives, label: Objectives, widget: text, required: false, i18n: true }
+      - { name: approach, label: Creative approach, widget: text, required: false, i18n: true }
+      - { name: methodology, label: Execution methodology, widget: text, required: false, i18n: true }
+      - { name: outcomes, label: Verified outcomes, widget: text, required: false, i18n: true, hint: "Only verified, client-approved results." }
+      - { name: cover, label: Cover image, widget: image, i18n: duplicate }
+      - { name: gallery, label: Gallery, widget: list, field: { name: image, label: Image, widget: image }, i18n: duplicate }
+      - { name: video, label: Video (MP4/HLS URL), widget: string, required: false, i18n: duplicate }
+      - name: verification
+        label: Verification status
+        widget: select
+        i18n: duplicate
+        options: [profile, caption, inferred, conflict, verified]
+      - { name: sourcePages, label: Source pages in profile, widget: list, required: false, i18n: duplicate }
+      - { name: scopeKnown, label: Scope confirmed, widget: boolean, default: false, i18n: duplicate }
+
+  - name: settings
+    label: Company & pages
+    files:
+      - { name: company, label: Company, file: content/company.json, format: json, i18n: true, fields: [
+          { name: positioning, label: Positioning, widget: string, i18n: true },
+          { name: statement, label: Brand statement, widget: string, i18n: true },
+          { name: tagline, label: Tagline, widget: string, i18n: true },
+          { name: about, label: About, widget: text, i18n: true },
+          { name: approach, label: Approach, widget: text, i18n: true },
+          { name: contact, label: Contact, widget: object, i18n: duplicate, fields: [{ name: email, widget: string }, { name: phone, widget: string }, { name: fax, widget: string }, { name: address, widget: string, required: false }] },
+          { name: profilePdf, label: Approved company profile (PDF), widget: file, required: false, i18n: duplicate },
+          { name: stats, label: Figures, widget: list, i18n: duplicate, fields: [{ name: id, widget: string }, { name: value, widget: string }, { name: verification, widget: select, options: [profile, conflict, verified] }, { name: source, widget: string }] } ] }
+      - { name: capabilities, label: Capabilities, file: content/capabilities.json, format: json, i18n: true, fields: [{ name: items, label: Capabilities, widget: list, i18n: true, fields: [{ name: slug, widget: string }, { name: name, widget: string }, { name: kicker, widget: string }, { name: intro, widget: text }, { name: services, widget: list }, { name: cover, widget: image }] }] }
+      - { name: ecosystem, label: Ecosystem companies, file: content/ecosystem.json, format: json, i18n: true, fields: [{ name: items, label: Companies, widget: list, i18n: true, fields: [{ name: slug, widget: string }, { name: name, widget: string }, { name: role, widget: string }, { name: desc, widget: text }, { name: relation, widget: select, options: [owned, partner] }, { name: relationLabel, widget: string }, { name: caps, widget: list }] }] }
+      - { name: leaders, label: Leadership, file: content/leaders.json, format: json, i18n: true, fields: [{ name: items, label: Leaders, widget: list, i18n: true, fields: [{ name: id, widget: string }, { name: name, widget: string }, { name: title, widget: string }, { name: photo, widget: image }, { name: bio, widget: text, required: false }] }] }
+      - { name: awards, label: Awards & certifications, file: content/awards.json, format: json, i18n: true, fields: [{ name: items, label: Awards, widget: list, i18n: true, fields: [{ name: id, widget: string }, { name: name, widget: string }, { name: detail, widget: string }, { name: date, widget: string }, { name: verification, widget: select, options: [profile, conflict, verified] }] }] }
