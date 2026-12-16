@@ -12,3 +12,13 @@
 10. **Arabic copy.** Profile Arabic is used verbatim where available; UI and some section copy was written by the web team and needs native brand-voice review, as does all English copy and the proposed Arabic rendering of the brand statement.
 11. **Logo.** Only a raster wordmark was available; the white version is a programmatic recolour. An official SVG lockup is needed.
 12. **Skills.** The ui-ux-pro-max search script is not installed here (checklist applied manually). Lottie, anime.js and component-library skills were intentionally not used to avoid redundant animation runtimes.
+
+
+## V3 additions
+- **Mobile performance:** lab TBT is 1.5–2.0 s on mobile with WebGL (software-rendered in the test VM) vs 0.46–0.68 s without. Measure on real devices before launch; if field INP is poor, make Balanced lighter or default touch devices to Essential.
+- **Brand approval needed:** every type 3 (translation) and type 5 (new UI copy) row in `CONTENT-SOURCE-MATRIX.md`, including the Arabic chapter names.
+- **Sound:** fully procedural and original; not reviewed by a sound designer; no listening tests.
+- **References:** only 3 references were inspected, and only as page text (see `REFERENCE-STUDY.md`).
+- **Accessibility:** automated checks only; no manual NVDA/VoiceOver/TalkBack audit yet.
+- **Recordings** are frame-by-frame captures from a software renderer. Scroll pacing is scripted and does not show real-device frame rates.
+- The `?audiolab` URL flag exposes the audio engine for offline rendering. It has no effect unless used deliberately, and it can be removed before launch.

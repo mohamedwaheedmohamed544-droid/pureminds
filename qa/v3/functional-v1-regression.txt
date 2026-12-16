@@ -1,0 +1,33 @@
+PASS  Brief: empty services blocked with error
+PASS  Brief: focus moved to invalid field
+PASS  Brief: live recommendations update  — Exhibitions, Conferences & Events | Production & Creative Solutions | GlobalMind | dv Advertising Agency | PURE DAILY | PURE POST
+PASS  Brief: reached step 2
+PASS  Brief: step-2 required errors shown
+PASS  Brief: invalid email rejected
+PASS  Brief: consent required
+PASS  Brief: review step shows summary
+PASS  Brief: preview submission confirms with reference + preview notice
+PASS  Brief: stored lead categorised
+PASS  Contact: ?topic prefill
+PASS  Contact (AR): Arabic error messages
+PASS  Keyboard: first Tab focuses skip link
+PASS  Menu: opens with focus inside dialog
+PASS  Menu: focus trapped
+PASS  Menu: Escape closes and returns focus
+PASS  Ecosystem: arrow keys move between nodes and update panel
+PASS  Language switch: same page in Arabic
+PASS  Arabic: dir=rtl lang=ar
+PASS  Root redirect honours stored language
+PASS  hreflang alternates present
+PASS  Work: category filter  — 32 → 8
+PASS  Work: empty category (Media Centers) hidden from public filters (V3 requirement)
+PASS  Reduced motion: no Lenis smooth scroll
+PASS  Reduced motion: reveal content visible
+PASS  Reduced motion: auto intensity = Essential (static art, no WebGL) — V3 behaviour
+PASS  Review mode shows editorial gaps
+PASS  Review notes hidden from visitors
+PASS  No WebGL: page fully usable, no canvas
+PASS  Navigation: single persistent canvas
+PASS  Navigation: heap growth bounded (<25 MB over 16 route changes)  — 9.9 MB → 10.2 MB
+
+31/31 passed

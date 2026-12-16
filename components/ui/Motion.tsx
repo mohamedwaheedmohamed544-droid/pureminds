@@ -41,7 +41,9 @@ export default function Motion() {
       // Client-side route change: reset scroll and move focus to the new content (WCAG focus-on-route-change)
       window.scrollTo(0, 0);
       (window as any).__lenis?.scrollTo(0, { immediate: true });
-      document.getElementById("main")?.focus({ preventScroll: true });
+      const main = document.getElementById("main");
+      main?.focus({ preventScroll: true });
+      if (!reduced && main) { main.classList.remove("pt-enter"); void main.offsetWidth; main.classList.add("pt-enter"); }
     }
 
     const ctx = gsap.context(() => {
@@ -58,6 +60,14 @@ export default function Motion() {
           const words = el.querySelectorAll<HTMLElement>(".w > span");
           gsap.fromTo(words, { yPercent: 110 }, { yPercent: 0, duration: 1.1, stagger: 0.045, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 90%", once: true } });
         });
+        // Concept → reality: media is revealed by scroll (clip) while its blueprint grid fades out
+        gsap.utils.toArray<HTMLElement>("[data-clip]").forEach((el) => {
+          const bp = el.querySelector(".blueprint");
+          const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 92%", end: "top 38%", scrub: 0.6 } });
+          tl.fromTo(el, { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", ease: "none" }, 0);
+          if (bp) tl.fromTo(bp, { opacity: 0.9 }, { opacity: 0, ease: "none" }, 0.15);
+          const img = el.querySelector("img"); if (img) tl.fromTo(img, { scale: 1.25 }, { scale: 1, ease: "none" }, 0);
+        });
         gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
           const amt = parseFloat(el.dataset.parallax || "12");
           gsap.fromTo(el, { yPercent: -amt / 2 }, { yPercent: amt / 2, ease: "none", scrollTrigger: { trigger: el.parentElement || el, start: "top bottom", end: "bottom top", scrub: true } });
@@ -70,6 +80,7 @@ export default function Motion() {
     let raf = 0;
     const measure = () => {
       raf = 0;
+      if (store.get().introActive) return;
       const sections = Array.from(document.querySelectorAll<HTMLElement>("[data-scene]"));
       const mid = innerHeight * 0.5;
       const hits = sections.filter((s) => { const r = s.getBoundingClientRect(); return r.top <= mid && r.bottom > mid; });
@@ -83,9 +94,13 @@ export default function Motion() {
     };
     const onScroll = () => { if (!raf) raf = requestAnimationFrame(measure); };
     measure();
+    let wasIntro = store.get().introActive;
+    const unIntro = store.subscribe(() => { const i = store.get().introActive; if (wasIntro && !i) onScroll(); wasIntro = i; });
     addEventListener("scroll", onScroll, { passive: true });
     addEventListener("resize", onScroll);
-    return () => { ctx.revert(); removeEventListener("scroll", onScroll); removeEventListener("resize", onScroll); cancelAnimationFrame(raf); };
+    // Hash deep-links (#chapter) land correctly even with smooth scrolling
+    if (location.hash) { const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) requestAnimationFrame(() => el.scrollIntoView()); }
+    return () => { ctx.revert(); unIntro(); removeEventListener("scroll", onScroll); removeEventListener("resize", onScroll); cancelAnimationFrame(raf); };
   }, [pathname]);
 
   return null;

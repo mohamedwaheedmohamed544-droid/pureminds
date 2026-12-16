@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { dict, href, nav, other, type Locale } from "@/lib/i18n";
 import { store } from "@/lib/store";
-import { setSound, soundPreference } from "@/lib/audio";
+import { prefsStore } from "@/lib/prefs";
 
 export default function Header({ locale }: { locale: Locale }) {
   const t = dict[locale];
@@ -12,7 +12,6 @@ export default function Header({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const sound = useSyncExternalStore(store.subscribe, () => store.get().sound, () => false);
-  const [pendingSound, setPendingSound] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
   const altPath = pathname.replace(/\/(ar|en)(?=\/|$)/, `/${other(locale)}`);
@@ -21,14 +20,6 @@ export default function Header({ locale }: { locale: Locale }) {
   useEffect(() => {
     const on = () => setScrolled(scrollY > 40);
     on(); addEventListener("scroll", on, { passive: true }); return () => removeEventListener("scroll", on);
-  }, []);
-  // Restore a stored sound preference on the first user gesture (autoplay policy)
-  useEffect(() => {
-    if (!soundPreference()) return;
-    setPendingSound(true);
-    const go = () => { setSound(true); setPendingSound(false); };
-    addEventListener("pointerdown", go, { once: true }); addEventListener("keydown", go, { once: true });
-    return () => { removeEventListener("pointerdown", go); removeEventListener("keydown", go); };
   }, []);
   // Menu: lock scroll, trap focus, close on Escape
   useEffect(() => {
@@ -55,7 +46,7 @@ export default function Header({ locale }: { locale: Locale }) {
       <a href="#main" className="skip">{t.ui.skip}</a>
       <header className={`hdr ${scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}>
         <Link href={href(locale)} className="hdr__logo" aria-label={`PureMinds — ${t.nav.home}`}>
-          <img src="/brand/pureminds-logo-white.png" alt="" width={150} height={32} />
+          <img className="logo--onDark" src="/brand/pureminds-logo-white.png" alt="" width={150} height={32} /><img className="logo--onLight" aria-hidden="true" src="/brand/pureminds-logo-navy.png" alt="" width={150} height={32} />
         </Link>
         <nav className="hdr__nav" aria-label={locale === "ar" ? "التنقل الرئيسي" : "Primary"}>
           {primary.map((k) => (
@@ -63,7 +54,7 @@ export default function Header({ locale }: { locale: Locale }) {
           ))}
         </nav>
         <div className="hdr__actions">
-          <button className={`iconbtn sound ${sound ? "is-on" : ""}`} onClick={() => setSound(!sound)} aria-pressed={sound} aria-label={sound ? t.ui.soundOff : t.ui.soundOn} title={pendingSound ? t.ui.soundOn : undefined}>
+          <button className={`iconbtn sound ${sound ? "is-on" : ""}`} onClick={() => prefsStore.setSound(!sound, !sound)} aria-pressed={sound} aria-label={sound ? t.ui.soundOff : t.ui.soundOn}>
             <span className="sound__bars" aria-hidden><i /><i /><i /><i /></span>
             <span className="sound__label">{t.ui.sound}</span>
           </button>

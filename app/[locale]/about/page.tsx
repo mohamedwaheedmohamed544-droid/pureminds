@@ -18,7 +18,7 @@ export default async function About({ params }: { params: Promise<{ locale: Loca
         <div className="wrap two">
           <div><Eyebrow n="01">{locale === "ar" ? "كيف نعمل" : "How we work"}</Eyebrow><Split text={locale === "ar" ? "من الفكرة إلى الأثر" : "From imagination to impact"} className="chapter__title" /></div>
           <div data-reveal><p className="lead" style={{ maxWidth: "none" }}>{c.approach}</p>
-            <ol className="process" style={{ marginTop: 32 }}>{t.home.process.map((s) => <li key={s}>{s}</li>)}</ol></div>
+            <ol className="process" style={{ marginTop: 32 }}>{c.chain.map((s: string) => <li key={s}>{s}</li>)}</ol></div>
         </div>
       </section>
       <section className="section" data-scene="ecosystem">

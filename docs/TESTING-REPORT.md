@@ -55,3 +55,31 @@ Safari/WebKit and Firefox engines, physical mobile devices and GPUs, screen read
 
 ## QA scripts
 Browser automation with puppeteer-core + Chrome; axe-core 4.x; Lighthouse 12. Scripts: link checker (Python), `crawl.mjs` (console + axe on all pages), `func.mjs` (31 functional assertions), `api.sh` (curl security cases). They are included under `qa/`.
+
+---
+
+# V3 — PureMinds Universe (branch `v3-universe`)
+
+All results below were produced by the scripts in `qa/v3/scripts/` against the static export (`STATIC_EXPORT=1`), served locally, using headless Chrome with software WebGL.
+
+| Suite | Result | Evidence |
+|---|---|---|
+| V3 functional + a11y (themes × languages, system theme, theme switch/persistence, 4 intensity modes, Genesis ×7, audio ×5, Control Center keyboard, empty categories, chapter deep link) | **42 / 42 pass** | `qa/v3/functional-v3.txt` |
+| V1 regression suite | **31 / 31 pass** (2 assertions updated to intended V3 behaviour, see below) | `qa/v3/functional-v1-regression.txt` |
+| Crawl: console + network errors, axe WCAG 2.0/2.1/2.2 A+AA + best practice | **115 pages, 0 errors, 0 violations** | `qa/v3/crawl-summary.txt` |
+| Horizontal overflow (390/768/1024/1280, AR+EN) | scrollWidth = viewport at every width | `qa/v3/scripts/measure.mjs` |
+| Lighthouse | see `docs/V3-SCORECARD.md` | `qa/v3/lighthouse-summary.json` |
+| Visual journeys (12 chapters + Genesis) | 5 captures, 0 page errors | `qa/v3/screens/` |
+| Recordings | desktop EN journey (with sound), mobile AR journey (with sound), theme transitions | delivered separately (too large for git) |
+
+**V1 assertions changed on purpose**
+1. *"Empty category shows honest empty state"* → empty categories are now hidden from public filters (V3 requirement).
+2. *"Reduced motion: WebGL still renders static scene"* → reduced motion now selects Essential intensity (static art, no WebGL). Visitors can still choose Balanced in the Control Center.
+
+**Bugs found and fixed during V3 testing**
+- Hydration mismatch (React #418): the Control Center rendered the Fullscreen button only on the client. React then re-rendered the whole root, which removed `html.intro`, so Genesis never showed in production. Fixed by mounting the button after hydration.
+- The Control Center panel was always visible (`[hidden]` overridden by `display: grid`).
+- Contrast: teal figure on Light Studio (2.29:1 → 4.4:1); filter count numbers in Light and Editorial (3.36/3.91:1 → ≥ 4.5:1).
+- Light Studio logo tinted by a CSS filter → swapped for the official navy logo file.
+- Mobile: page 20 px wider than the viewport (default `<figure>` margin), which shifted the Arabic layout → fixed, plus `overflow-x: clip` guard.
+- Auto intensity was too aggressive on 2-core machines (Essential) → Essential now requires ≤ 2 cores **and** ≤ 2 GB.

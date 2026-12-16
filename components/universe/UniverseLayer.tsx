@@ -1,60 +1,57 @@
 "use client";
 import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { store } from "@/lib/store";
+import type { Quality } from "./Scene";
 
 const Scene = dynamic(() => import("./Scene"), { ssr: false, loading: () => null });
 
-function hasWebGL() {
-  try {
-    const c = document.createElement("canvas");
-    return !!(c.getContext("webgl2") || c.getContext("webgl"));
-  } catch { return false; }
+function hasWebGL() { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { return false; } }
+
+function quality(intensity: "full" | "balanced"): Quality {
+  const mobile = matchMedia("(max-width: 820px), (pointer: coarse)").matches;
+  if (intensity === "full") return mobile ? { particles: 6500, blades: 700, dpr: [1, 1.5], rich: true } : { particles: 14000, blades: 1400, dpr: [1, 1.75], rich: true };
+  return mobile ? { particles: 3200, blades: 360, dpr: [1, 1.25], rich: false } : { particles: 6000, blades: 600, dpr: [1, 1.25], rich: false };
 }
 
-/** Fixed full-viewport WebGL layer behind the page, plus chapter tracking and pointer input. */
+/** Fixed full-viewport layer behind the page: WebGL universe (Full/Balanced) or a static art-directed backdrop (Essential / no WebGL). */
 export default function UniverseLayer() {
-  const [cfg, setCfg] = useState<null | { count: number; reduced: boolean; dpr: [number, number] }>(null);
-  const [fallback, setFallback] = useState(false);
+  const intensity = useSyncExternalStore(store.subscribe, () => store.get().intensity, () => "full" as const);
+  const [ok, setOk] = useState<null | boolean>(null);
+  const [armed, setArmed] = useState(false);
+  const reduced = typeof window !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const params = new URLSearchParams(location.search);
-    if (!hasWebGL() || params.has("nogl")) { setFallback(true); store.set({ webgl: "off" }); document.documentElement.dataset.webgl = "off"; return; }
-    const mobile = window.matchMedia("(max-width: 820px), (pointer: coarse)").matches;
-    const cores = navigator.hardwareConcurrency || 4;
-    const mem = (navigator as any).deviceMemory || 4;
-    const low = cores <= 4 || mem <= 2;
-    const count = mobile ? (low ? 3500 : 6000) : low ? 7000 : 14000;
-    const dpr: [number, number] = mobile ? [1, 1.5] : [1, 1.75];
-    // Defer the 3D bundle until the browser is idle so text/LCP render first.
-    const start = () => { setCfg({ count, reduced, dpr }); store.set({ webgl: "on" }); document.documentElement.dataset.webgl = "on"; };
-    const ric = (window as any).requestIdleCallback as undefined | ((cb: () => void, o?: any) => number);
-    let id = 0; let cancelled = false;
-    const schedule = () => { if (cancelled) return; id = ric ? ric(start, { timeout: mobile ? 3500 : 1500 }) : window.setTimeout(start, mobile ? 1500 : 400); };
-    const delay = window.setTimeout(schedule, mobile ? 1200 : 0); // mobile: let the first paint and hydration finish first
-    return () => { cancelled = true; clearTimeout(delay); if (!ric) clearTimeout(id); };
+    const gl = hasWebGL() && !new URLSearchParams(location.search).has("nogl");
+    setOk(gl); store.set({ webgl: gl ? "on" : "off" }); document.documentElement.dataset.webgl = gl ? "on" : "off";
+    // During the Genesis intro the scene is needed immediately; otherwise defer to idle so text paints first.
+    const intro = document.documentElement.classList.contains("intro");
+    // On touch devices even the intro waits a beat, so hydration and first paint finish first (Genesis waits for the scene, max 7 s).
+    if (intro && !matchMedia("(pointer: coarse)").matches) { setArmed(true); return; }
+    const mobile = matchMedia("(pointer: coarse)").matches; const ric = (window as any).requestIdleCallback;
+    const t = window.setTimeout(() => { ric ? ric(() => setArmed(true), { timeout: intro ? 1200 : mobile ? 3000 : 1200 }) : setArmed(true); }, intro ? 300 : mobile ? 900 : 0);
+    return () => clearTimeout(t);
   }, []);
 
-  // Pointer → store (normalised device coords)
+  // Pointer (mouse) and touch-drag → store, in normalised device coordinates
   useEffect(() => {
-    let raf = 0; let px = 0, py = 0;
-    const onMove = (e: PointerEvent) => {
-      if (e.pointerType === "touch") return;
-      px = (e.clientX / innerWidth) * 2 - 1; py = -((e.clientY / innerHeight) * 2 - 1);
-      if (!raf) raf = requestAnimationFrame(() => { raf = 0; store.set({ pointer: { x: px, y: py } }); });
-    };
-    const onLeave = () => store.set({ pointer: { x: 9, y: 9 } });
-    window.addEventListener("pointermove", onMove, { passive: true });
-    document.addEventListener("pointerleave", onLeave);
-    return () => { window.removeEventListener("pointermove", onMove); document.removeEventListener("pointerleave", onLeave); };
+    let raf = 0, px = 9, py = 9;
+    const flush = () => { raf = 0; store.quiet({ pointer: { x: px, y: py } }); };
+    const onMove = (e: PointerEvent) => { if (e.pointerType === "touch" && e.buttons === 0) return; px = (e.clientX / innerWidth) * 2 - 1; py = -((e.clientY / innerHeight) * 2 - 1); if (!raf) raf = requestAnimationFrame(flush); };
+    const onEnd = (e: PointerEvent) => { if (e.pointerType === "touch") { px = py = 9; if (!raf) raf = requestAnimationFrame(flush); } };
+    const onLeave = () => { px = py = 9; flush(); };
+    addEventListener("pointermove", onMove, { passive: true }); addEventListener("pointerup", onEnd); document.addEventListener("pointerleave", onLeave);
+    return () => { removeEventListener("pointermove", onMove); removeEventListener("pointerup", onEnd); document.removeEventListener("pointerleave", onLeave); };
   }, []);
 
+  const live = ok && armed && intensity !== "essential";
   return (
     <div className="universe" aria-hidden="true">
       <div className="universe__backdrop" />
-      {cfg && !fallback && <div className="universe__canvas"><Scene count={cfg.count} reduced={cfg.reduced} dpr={cfg.dpr} /></div>}
+      <div className="universe__art" />
+      {live && <div className="universe__canvas"><Scene key={intensity} q={quality(intensity as "full" | "balanced")} reduced={reduced} /></div>}
       <div className="universe__vignette" />
+      <div className="universe__grain" />
     </div>
   );
 }

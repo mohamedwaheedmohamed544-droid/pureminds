@@ -21,7 +21,7 @@ Everything on the site is taken from the *PureMinds Profile 2027* (95 pp., image
 - Office address is not in the profile → "Address to be confirmed".
 - Approved downloadable company profile PDF → CTA disabled until supplied.
 - Careers openings, Insights articles → empty states.
-- Arabic statement used for "PURE-MINDS WITH AUTHENTIC IMPACT.": «عقول صافية بأثر أصيل» — **proposed translation; needs brand approval.** Tagline «من الفكرة إلى الأثر.. مالنا حدود» is from p. 95.
+- "PURE-MINDS WITH AUTHENTIC IMPACT." (pp. 3, 13) is shown in its original Latin form on the Arabic site too. V3 removed the V1 proposed Arabic rendering «عقول صافية بأثر أصيل» (not in the profile). Tagline «من الفكرة إلى الأثر.. مالنا حدود» is verbatim from p. 95; the English line is a translation (needs approval).
 - English copy is a translation of the Arabic profile text by the web team — needs brand review.
 
 ## C. Projects (32) — all from captions; scope and outcomes unknown

@@ -9,7 +9,7 @@ export default function Footer({ locale }: { locale: Locale }) {
     <footer className="ftr">
       <div className="ftr__top wrap">
         <div className="ftr__brand">
-          <img src="/brand/pureminds-logo-white.png" alt="PureMinds" width={190} height={40} loading="lazy" />
+          <img className="logo--onDark" src="/brand/pureminds-logo-white.png" alt="PureMinds" width={190} height={40} loading="lazy" /><img className="logo--onLight" aria-hidden="true" src="/brand/pureminds-logo-navy.png" alt="" width={190} height={40} loading="lazy" />
           <p>{c.tagline}</p>
         </div>
         <nav className="ftr__nav" aria-label={locale === "ar" ? "روابط التذييل" : "Footer"}>

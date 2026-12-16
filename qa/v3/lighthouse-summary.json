@@ -1,0 +1,52 @@
+{
+ "environment": "Lighthouse 12 lab, headless Chrome with SwiftShader (software WebGL, no GPU), 2-core VM; mobile = default simulated throttling",
+ "results": {
+  "en_mobile": {
+   "performance": 63,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "LCP": "1.7 s",
+   "CLS": "0.001",
+   "TBT": "2,020 ms",
+   "FCP": "1.7 s"
+  },
+  "en_desktop": {
+   "performance": 82,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "LCP": "0.4 s",
+   "CLS": "0.001",
+   "TBT": "290 ms",
+   "FCP": "0.4 s"
+  },
+  "ar_mobile": {
+   "performance": 64,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "LCP": "1.7 s",
+   "CLS": "0.012",
+   "TBT": "1,770 ms",
+   "FCP": "1.7 s"
+  },
+  "ar_desktop": {
+   "performance": 82,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "LCP": "0.4 s",
+   "CLS": "0.061",
+   "TBT": "280 ms",
+   "FCP": "0.4 s"
+  },
+  "en_mobile_nogl": {
+   "performance": 81,
+   "LCP": "1.7 s",
+   "CLS": "0",
+   "TBT": "680 ms",
+   "FCP": "1.7 s"
+  }
+ }
+}

@@ -47,9 +47,26 @@
     ],
     "name": "بيورمايندز",
     "positioning": "PUREMINDS CREATIVE CO.",
-    "statement": "عقول صافية بأثر أصيل",
+    "statement": "PURE-MINDS WITH AUTHENTIC IMPACT.",
     "statementLatin": "PURE-MINDS WITH AUTHENTIC IMPACT.",
     "tagline": "من الفكرة إلى الأثر.. مالنا حدود",
+    "entity": "الكيان",
+    "lede": "بيورمايندز مجموعة سعودية متكاملة تعمل في تصميم وإدارة وتنفيذ التجارب والفعاليات والحملات الاتصالية.",
+    "system": {
+      "title": "منظومة الخدمات",
+      "kicker": "من الفكرة والتخطيط إلى الإنتاج والتشغيل وصناعة الأثر",
+      "body": "تعمل بيورمايندز كمنظومة خدمات تغطي دورة المشروع كاملة. تعمل هذه القدرات في مسار واحد يربط الاستراتيجية بالإبداع، والإنتاج بالتشغيل، والمحتوى بالتوثيق؛ لتصل تجربة العميل مكتملة الرسالة وواضحة المخرجات."
+    },
+    "chain": [
+      "الفكرة الإبداعية",
+      "التخطيط",
+      "الإنتاج",
+      "التصنيع",
+      "التشغيل",
+      "التوثيق"
+    ],
+    "why": "لماذا بيور مايندز؟",
+    "unique": "Unique perspectives that redefine Creative Standards",
     "about": "بيورمايندز مجموعة سعودية متكاملة تعمل في تصميم وإدارة وتنفيذ التجارب والفعاليات والحملات الاتصالية. تجمع داخل منظومتها بين الفكرة الإبداعية، والتخطيط، والإنتاج، والتصنيع، والتشغيل، والتوثيق؛ لتمنح الجهات الحكومية والمؤسسات الكبرى شريكًا قادرًا على إدارة المشروع من بدايته حتى اكتمال أثره.",
     "approach": "نبدأ بفهم الرسالة والجمهور وسياق المشاركة، ثم نصوغ المفهوم، ونبني التجربة، ونقود التنفيذ الميداني وصولًا إلى مخرجات واضحة قابلة للتوثيق والقياس.",
     "statLabels": {
@@ -112,6 +129,23 @@
     "statement": "PURE-MINDS WITH AUTHENTIC IMPACT.",
     "statementLatin": "PURE-MINDS WITH AUTHENTIC IMPACT.",
     "tagline": "From idea to impact — no limits.",
+    "entity": "The Entity",
+    "lede": "An integrated Saudi group that designs, manages and delivers experiences, events and communication campaigns.",
+    "system": {
+      "title": "The Service System",
+      "kicker": "From idea and planning to production, operations and impact",
+      "body": "PureMinds works as a service system that covers the full project cycle. Its capabilities run along one path that links strategy with creativity, production with operations, and content with documentation — so the client's experience arrives with a complete message and clear outcomes."
+    },
+    "chain": [
+      "Creative idea",
+      "Planning",
+      "Production",
+      "Fabrication",
+      "Operations",
+      "Documentation"
+    ],
+    "why": "Why PureMinds?",
+    "unique": "Unique perspectives that redefine Creative Standards",
     "about": "PureMinds is an integrated Saudi group that designs, manages and delivers experiences, events and communication campaigns. Its ecosystem brings creative thinking, planning, production, fabrication, operations and documentation under one roof — giving government entities and major organisations a partner able to run a project from its first idea to its full impact.",
     "approach": "We start by understanding the message, the audience and the context of participation. Then we shape the concept, build the experience and lead on-ground delivery — through to clear outcomes that can be documented and measured.",
     "statLabels": {
