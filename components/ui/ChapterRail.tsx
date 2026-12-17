@@ -3,7 +3,7 @@ import { useEffect, useRef, useSyncExternalStore } from "react";
 import { store } from "@/lib/store";
 import { uiSound } from "@/lib/audio";
 
-export type Chapter = { id: string; n: string; label: string; scene: string };
+export type Chapter = { id: string; n: string; label: string; scene: string; scenes?: string[] };
 
 /** Chapter progress + direct navigation for the homepage journey (keyboard accessible, no scroll hijack). */
 export default function ChapterRail({ chapters, label }: { chapters: Chapter[]; label: string }) {
@@ -11,7 +11,7 @@ export default function ChapterRail({ chapters, label }: { chapters: Chapter[]; 
   // Progress is painted straight to the bar (no React render per scroll frame)
   const bar = useRef<HTMLSpanElement>(null);
   useEffect(() => store.subscribe(() => { if (bar.current) bar.current.style.transform = `scaleY(${Math.max(0.08, store.get().sceneProgress)})`; }), []);
-  const idx = Math.max(0, chapters.findIndex((c) => c.scene === scene));
+  const idx = Math.max(0, chapters.findIndex((c) => c.scene === scene || !!c.scenes?.includes(scene)));
   const go = (id: string, e: React.MouseEvent) => {
     e.preventDefault(); uiSound("tick", e.clientX);
     const el = document.getElementById(id); if (!el) return;

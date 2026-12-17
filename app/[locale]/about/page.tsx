@@ -1,7 +1,7 @@
 import type { Locale } from "@/lib/i18n";
 import { dict } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
-import { getCompany, getValues, getWhy } from "@/lib/content";
+import { getCompany, getValues, getWhy, projectHero } from "@/lib/content";
 import { CTA, Eyebrow, PageHero, Split } from "@/components/ui/bits";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -13,7 +13,7 @@ export default async function About({ params }: { params: Promise<{ locale: Loca
   const { locale } = await params; const t = dict[locale]; const c = getCompany(locale);
   return (
     <>
-      <PageHero scene="hero" eyebrow={c.positioning} title={c.statement} intro={c.about} />
+      <PageHero scene="hero" eyebrow={c.positioning} title={c.statement} intro={c.about} {...projectHero("king-abdulaziz-quality-award", locale)} />
       <section className="section" data-scene="ambient">
         <div className="wrap two">
           <div><Eyebrow n="01">{locale === "ar" ? "كيف نعمل" : "How we work"}</Eyebrow><Split text={locale === "ar" ? "من الفكرة إلى الأثر" : "From imagination to impact"} className="chapter__title" /></div>

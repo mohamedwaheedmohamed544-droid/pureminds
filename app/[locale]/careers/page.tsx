@@ -1,3 +1,4 @@
+import { mediaDims } from "@/lib/dims";
 import type { Locale } from "@/lib/i18n";
 import { dict, href } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
@@ -12,7 +13,7 @@ export default async function Careers({ params }: { params: Promise<{ locale: Lo
   return (<>
     <PageHero scene="people" eyebrow={t.nav.careers} title={ar ? "لكل تجربة استثنائية… فريق استثنائي" : "Every exceptional experience needs an exceptional team"} intro={ar ? "انضم إلى أكثر من 275 موظفًا — 90% منهم كوادر وطنية — في بيئة عمل حاصلة على شهادة Great Place To Work." : "Join 275+ people — 90% Saudi talent — in a Great Place To Work–certified environment."} />
     <section className="section" data-scene="people" style={{ paddingTop: 0 }}><div className="wrap two">
-      <figure className="media-tile" style={{ margin: 0 }}><img src="/media/team-grid.webp" alt={ar ? "فريق بيورمايندز" : "PureMinds team"} loading="lazy" style={{ objectPosition: "top" }} /></figure>
+      <figure className="media-tile" style={{ margin: 0 }}><img {...mediaDims("/media/team-grid.webp")} src="/media/team-grid.webp" alt={ar ? "فريق بيورمايندز" : "PureMinds team"} loading="lazy" style={{ objectPosition: "top" }} /></figure>
       <div className="prose">
         <h2>{ar ? "الوظائف المتاحة" : "Open positions"}</h2>
         <p>{ar ? "لا توجد وظائف منشورة حاليًا. تُدار الإعلانات الوظيفية من نظام إدارة المحتوى." : "There are no published openings right now. Job listings are managed from the CMS."}</p>

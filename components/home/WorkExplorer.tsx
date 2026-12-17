@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
+import { mediaDims } from "@/lib/dims";
 import { href, type Locale } from "@/lib/i18n";
 
 type P = { slug: string; title: string; category: string; sector: string; year: number | null; cover: string; alt?: string };
@@ -58,8 +59,8 @@ export default function WorkExplorer({ locale, projects, categories, sectors, la
           {list.map((p, i) => (
             <Link key={p.slug} href={href(locale, `work/${p.slug}`)} className={`pcard ${view === "grid" ? (i % 7 === 0 ? "pcard--lg" : "pcard--md") : ""}`}>
               <span className="pcard__media">
-                <img src={p.cover} alt="" loading={i < 2 ? "eager" : "lazy"} decoding="async" />
-                {p.alt && <img className="pcard__alt" src={p.alt} alt="" loading="lazy" decoding="async" />}
+                <img src={p.cover} alt="" loading={i < 2 ? "eager" : "lazy"} decoding="async" {...mediaDims(p.cover)} />
+                {p.alt && <img className="pcard__alt" src={p.alt} alt="" loading="lazy" decoding="async" {...mediaDims(p.alt)} />}
               </span>
               <span className="pcard__meta">
                 <span className="pcard__tags">{catName(p.category)}{secName(p.sector) ? ` · ${secName(p.sector)}` : ""}{p.year ? ` · ${p.year}` : ""}</span>

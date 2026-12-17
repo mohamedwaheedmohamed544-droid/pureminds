@@ -1,3 +1,4 @@
+import { mediaDims } from "@/lib/dims";
 import type { Locale } from "@/lib/i18n";
 import { dict, locales } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
@@ -26,7 +27,7 @@ export default async function Cap({ params }: { params: Promise<{ locale: Locale
       <PageHero scene={c.scene} n={c.world} eyebrow={c.short} title={c.name} intro={c.kicker} />
       <section className="section" data-scene={c.scene}>
         <div className="wrap two">
-          <figure style={{ margin: 0 }} className="media-tile" data-reveal><img src={c.cover} alt="" /></figure>
+          <figure style={{ margin: 0 }} className="media-tile" data-reveal><img {...mediaDims(c.cover)} src={c.cover} alt="" /></figure>
           <div data-reveal><p className="lead" style={{ maxWidth: "none" }}>{c.intro}</p>{c.closing && <p className="kicker" style={{ marginTop: 24 }}>{c.closing}</p>}</div>
         </div>
       </section>

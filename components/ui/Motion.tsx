@@ -51,10 +51,10 @@ export default function Motion() {
         document.documentElement.classList.add("js-motion");
         gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((el) => {
           const d = parseFloat(el.dataset.delay || "0");
-          gsap.fromTo(el, { autoAlpha: 0, y: 36 }, { autoAlpha: 1, y: 0, duration: 1.0, delay: d, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
+          gsap.fromTo(el, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 1.0, delay: d, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
         });
         gsap.utils.toArray<HTMLElement>("[data-stagger]").forEach((el) => {
-          gsap.fromTo(el.children, { autoAlpha: 0, y: 28 }, { autoAlpha: 1, y: 0, duration: 0.9, stagger: 0.06, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 85%", once: true } });
+          gsap.fromTo(el.children, { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.06, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 85%", once: true } });
         });
         gsap.utils.toArray<HTMLElement>("[data-split]").forEach((el) => {
           const words = el.querySelectorAll<HTMLElement>(".w > span");

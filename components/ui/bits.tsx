@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { dict, href, type Locale } from "@/lib/i18n";
+import { mediaDims } from "@/lib/dims";
 import type { Project } from "@/lib/content";
 import { getCategories, getSectors } from "@/lib/content";
 
@@ -19,12 +20,19 @@ export function Eyebrow({ n, children }: { n?: string; children: ReactNode }) {
   return <p className="eyebrow">{n && <span className="eyebrow__n">{n}</span>}<bdi>{children}</bdi></p>;
 }
 
-export function PageHero({ scene, eyebrow, title, intro, n, children }: { scene: string; eyebrow: string; title: string; intro?: string; n?: string; children?: ReactNode }) {
+export function PageHero({ scene, eyebrow, title, intro, n, children, image, credit }: { scene: string; eyebrow: string; title: string; intro?: string; n?: string; children?: ReactNode; image?: { src: string; alt: string; width: number; height: number }; credit?: string }) {
   return (
-    <section className="phero" data-scene={scene}>
+    <section className={`phero${image ? " phero--media" : ""}`} data-scene={scene}>
+      {image && (
+        <figure className="phero__media">
+          <img src={image.src} alt={image.alt} width={image.width} height={image.height} fetchPriority="high" />
+          {credit && <figcaption className="phero__credit">{credit}</figcaption>}
+        </figure>
+      )}
       <div className="wrap">
         <Eyebrow n={n}>{eyebrow}</Eyebrow>
-        <Split as="h1" text={title} className="phero__title" />
+        {/[\u0600-\u06FF]/.test(title) ? <Split as="h1" text={title} className="phero__title" />
+          : <h1 className="phero__title phero__title--latin" lang="en" dir="ltr">{title}</h1>}
         {intro && <p className="phero__intro" data-reveal data-delay="0.2">{intro}</p>}
         {children}
       </div>
@@ -38,8 +46,8 @@ export function ProjectCard({ p, locale, size = "md", priority = false }: { p: P
   return (
     <Link href={href(locale, `work/${p.slug}`)} className={`pcard pcard--${size}`} data-cat={p.category} data-sector={p.sector}>
       <span className="pcard__media">
-        <img src={p.cover} alt="" loading={priority ? "eager" : "lazy"} decoding="async" />
-        {p.gallery[0] && <img className="pcard__alt" src={p.gallery[0]} alt="" loading="lazy" decoding="async" />}
+        <img src={p.cover} alt="" loading={priority ? "eager" : "lazy"} decoding="async" {...mediaDims(p.cover)} />
+        {p.gallery[0] && <img className="pcard__alt" src={p.gallery[0]} alt="" loading="lazy" decoding="async" {...mediaDims(p.gallery[0])} />}
       </span>
       <span className="pcard__meta">
         <span className="pcard__tags">{cat?.name[locale]}{sec ? ` · ${sec.name[locale]}` : ""}{p.year ? ` · ${p.year}` : ""}</span>

@@ -1,3 +1,4 @@
+import { mediaDims } from "@/lib/dims";
 import type { Locale } from "@/lib/i18n";
 import { dict } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
@@ -16,7 +17,7 @@ export default async function Inside({ params }: { params: Promise<{ locale: Loc
       <section className="section" data-scene="inside">
         <div className="wrap inside">
           <figure className="inside__hero" style={{ margin: 0 }} data-reveal>
-            <img src="/media/studio-stage.webp" alt={a.studio.name} />
+            <img {...mediaDims("/media/studio-stage.webp")} src="/media/studio-stage.webp" alt={a.studio.name} />
             <figcaption className="inside__cap"><span className="big num">300 m²</span><p style={{ fontWeight: 700, fontSize: "var(--t-xl)" }}>{a.studio.name}</p><p style={{ color: "var(--fg-2)" }}>{a.studio.area}</p></figcaption>
           </figure>
           <div className="inside__side">
@@ -28,12 +29,12 @@ export default async function Inside({ params }: { params: Promise<{ locale: Loc
       </section>
       <section className="section" data-scene="production">
         <div className="wrap two">
-          <figure className="media-tile" style={{ margin: 0 }} data-reveal><img src="/media/pure-daily.webp" alt="PURE DAILY" loading="lazy" /><figcaption>PURE DAILY</figcaption></figure>
+          <figure className="media-tile" style={{ margin: 0 }} data-reveal><img {...mediaDims("/media/pure-daily.webp")} src="/media/pure-daily.webp" alt="PURE DAILY" loading="lazy" /><figcaption>PURE DAILY</figcaption></figure>
           <div data-reveal><Eyebrow>PURE DAILY</Eyebrow><p className="lead" style={{ maxWidth: "none" }}>{daily.desc}</p><ul className="world__list" style={{ ["--w-color" as any]: "var(--c-teal)" }}>{daily.features.map((f) => <li key={f}>{f}</li>)}</ul></div>
         </div>
         <div className="wrap two" style={{ marginTop: 80 }}>
           <div data-reveal><Eyebrow>PURE POST</Eyebrow><p className="lead" style={{ maxWidth: "none" }}>{post.desc}</p></div>
-          <figure className="media-tile" style={{ margin: 0 }} data-reveal><img src="/media/pure-post.webp" alt="PURE POST" loading="lazy" /><figcaption>PURE POST</figcaption></figure>
+          <figure className="media-tile" style={{ margin: 0 }} data-reveal><img {...mediaDims("/media/pure-post.webp")} src="/media/pure-post.webp" alt="PURE POST" loading="lazy" /><figcaption>PURE POST</figcaption></figure>
         </div>
         <div className="wrap"><ul className="units" data-stagger>{a.units.slice(2).map((u) => <li className="unit" key={u.id}><h3>{u.name}</h3><p>{u.desc}</p></li>)}</ul>
           <Note locale={locale} />

@@ -1,3 +1,4 @@
+import { mediaDims } from "@/lib/dims";
 import { notFound } from "next/navigation";
 import type { Locale } from "@/lib/i18n";
 import { dict, locales } from "@/lib/i18n";
@@ -27,7 +28,7 @@ export default async function Case({ params }: { params: Promise<{ locale: Local
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <header className="case-hero" data-scene={SCENE[p.sector] || "events"}>
-        <div className="case-hero__img"><img src={p.cover} alt="" data-parallax="8" /></div>
+        <div className="case-hero__img"><img {...mediaDims(p.cover)} src={p.cover} alt="" data-parallax="8" /></div>
         <div className="wrap">
           <Eyebrow>{cat}</Eyebrow>
           <h1 data-reveal>{p.title}</h1>
@@ -57,7 +58,7 @@ export default async function Case({ params }: { params: Promise<{ locale: Local
           )}
           <h2 className="eyebrow" style={{ marginTop: 64 }}>{t.ui.gallery}</h2>
           <div className="gallery" data-stagger>
-            {p.gallery.map((g, i) => <figure key={g}><img src={g} alt={`${p.title} — ${i + 1}`} loading="lazy" width={1600} height={900} /></figure>)}
+            {p.gallery.map((g, i) => <figure key={g}><img {...mediaDims(g)} src={g} alt={`${p.title} — ${i + 1}`} loading="lazy" width={1600} height={900} /></figure>)}
           </div>
           <Note locale={locale} />
         </div>

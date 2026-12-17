@@ -45,3 +45,13 @@ export const getLocations = () => read("locations.json").items as {
 export const getCategories = () => read("categories.json").items as { id: string; n: string; name: Bi }[];
 export const getSectors = () => read("sectors.json").items as { id: string; name: Bi }[];
 export const getWhy = (l: Locale) => read("why.json")[l].items as { title: string; body: string }[];
+
+// ---- Real pixel sizes of local media (content/media-dims.json), for width/height attributes ----
+import { mediaDims } from "./dims";
+export { mediaDims };
+/** A page hero photograph taken from a real project record: picture, alt text and caption all come from the project. */
+export function projectHero(slug: string, l: Locale): { image?: { src: string; alt: string; width: number; height: number }; credit?: string } {
+  const p = getProjects(l).find((x) => x.slug === slug); if (!p) return {};
+  const { width, height } = mediaDims(p.cover); if (!width || !height) return {};
+  return { image: { src: p.cover, alt: p.title, width, height }, credit: [p.title, p.year].filter(Boolean).join(" · ") };
+}

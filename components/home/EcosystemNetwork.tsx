@@ -31,6 +31,7 @@ export default function EcosystemNetwork({ locale, items, capNames, labels }: {
             <g key={it.slug} className={`eco__node is-${it.relation} ${i === active ? "is-on" : ""}`} tabIndex={0} role="button" aria-pressed={i === active}
               onClick={() => select(i)} onMouseEnter={() => select(i)} onFocus={() => select(i)}
               onKeyDown={(ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(i); } if (ev.key === "ArrowRight" || ev.key === "ArrowDown") { ev.preventDefault(); (ev.currentTarget.parentNode?.querySelectorAll<SVGGElement>(".eco__node")[(i + 1) % items.length])?.focus(); } if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") { ev.preventDefault(); (ev.currentTarget.parentNode?.querySelectorAll<SVGGElement>(".eco__node")[(i - 1 + items.length) % items.length])?.focus(); } }}>
+              <circle className="eco__hit" cx={x} cy={y} r="58" fill="transparent" aria-hidden="true" />
               <circle className="ring" cx={x} cy={y} r="40" strokeWidth="1.5" />
               <text x={x} y={y + 62} textAnchor="middle">{it.name}</text>
               <text className="sub" x={x} y={y + 80} textAnchor="middle">{it.role}</text>

@@ -119,7 +119,7 @@ export default function BriefBuilder({ locale, email }: { locale: Locale; email:
   return (
     <div className="brief">
       <form ref={formRef} className="form" onSubmit={submit} noValidate>
-        <ol className="steps" aria-label={ar ? "خطوات الطلب" : "Brief steps"}>
+        <ol className="steps" tabIndex={0} aria-label={ar ? "خطوات الطلب" : "Brief steps"}>
           {t.steps.map((s, i) => <li key={s} aria-current={i === step ? "step" : undefined} className={i < step ? "done" : ""}>{s}</li>)}
         </ol>
         <h2 ref={headingRef} tabIndex={-1} className="sr">{t.steps[step]}</h2>

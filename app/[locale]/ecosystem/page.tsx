@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Locale } from "@/lib/i18n";
 import { dict, href } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
-import { getCapabilities, getEcosystem } from "@/lib/content";
+import { getCapabilities, getEcosystem, mediaDims, getAssets } from "@/lib/content";
 import { PageHero, Eyebrow } from "@/components/ui/bits";
 import EcosystemNetwork from "@/components/home/EcosystemNetwork";
 
@@ -13,10 +13,10 @@ export default async function Eco({ params }: { params: Promise<{ locale: Locale
   const { locale } = await params; const t = dict[locale]; const eco = getEcosystem(locale); const caps = getCapabilities(locale);
   return (
     <>
-      <PageHero scene="ecosystem" eyebrow={t.nav.ecosystem} title={t.home.ecoTitle} intro={t.home.ecoIntro} />
+      <PageHero scene="ecosystem" eyebrow={t.nav.ecosystem} title={t.home.ecoTitle} intro={t.home.ecoIntro} image={{ src: "/media/studio-stage.webp", alt: getAssets(locale).studio.name, ...(mediaDims("/media/studio-stage.webp") as { width: number; height: number }) }} credit={getAssets(locale).studio.name} />
       <section className="section" data-scene="ecosystem">
         <div className="wrap">
-          <h2 className="sr">{t.home.ecoTitle}</h2>
+          <h2 className="sr">{locale === "ar" ? "خريطة المنظومة" : "Ecosystem map"}</h2>
           <EcosystemNetwork locale={locale} items={eco} capNames={Object.fromEntries(caps.map((x) => [x.slug, x.name]))} labels={{ select: t.ui.select, caps: t.ui.capabilitiesLinked, more: t.ui.learnMore, core: "PureMinds" }} />
           <Eyebrow>{t.ui.list}</Eyebrow>
           <ul className="eco__list" data-stagger>

@@ -55,6 +55,7 @@ export default function Header({ locale }: { locale: Locale }) {
         </nav>
         <div className="hdr__actions">
           <button className={`iconbtn sound ${sound ? "is-on" : ""}`} onClick={() => prefsStore.setSound(!sound, !sound)} aria-pressed={sound} aria-label={sound ? t.ui.soundOff : t.ui.soundOn}>
+            <svg className="sound__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" />{sound ? <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" /> : <path d="M17 9l5 6M22 9l-5 6" />}</svg>
             <span className="sound__bars" aria-hidden><i /><i /><i /><i /></span>
             <span className="sound__label">{t.ui.sound}</span>
           </button>

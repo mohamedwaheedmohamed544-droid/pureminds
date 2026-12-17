@@ -1,8 +1,9 @@
+import { mediaDims } from "@/lib/dims";
 import Link from "next/link";
 import type { Locale } from "@/lib/i18n";
 import { dict, href } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
-import { getCapabilities } from "@/lib/content";
+import { getCapabilities, projectHero } from "@/lib/content";
 import { Arrow, PageHero } from "@/components/ui/bits";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -13,7 +14,7 @@ export default async function Caps({ params }: { params: Promise<{ locale: Local
   const { locale } = await params; const t = dict[locale];
   return (
     <>
-      <PageHero scene="hero" eyebrow={t.nav.capabilities} title={t.home.worldsTitle} intro={t.home.worldsIntro} />
+      <PageHero scene="hero" eyebrow={t.nav.capabilities} title={t.home.worldsTitle} intro={t.home.worldsIntro} {...projectHero("gosh7", locale)} />
       <div className="wrap worlds" style={{ marginBottom: 120 }}>
         {getCapabilities(locale).map((c) => (
           <article key={c.slug} className="world" data-scene={c.scene} style={{ ["--w-color" as any]: COLORS[c.color] }}>
@@ -23,7 +24,7 @@ export default async function Caps({ params }: { params: Promise<{ locale: Local
               <p style={{ color: "var(--fg-2)", marginTop: 16 }}>{c.intro}</p>
               <Link className="link" href={href(locale, `capabilities/${c.slug}`)}>{t.ui.learnMore}<span className="sr"> — {c.name}</span><Arrow /></Link>
             </div>
-            <figure className="world__media" style={{ margin: 0 }} data-reveal><img src={c.cover} alt="" loading="lazy" /></figure>
+            <figure className="world__media" style={{ margin: 0 }} data-reveal><img {...mediaDims(c.cover)} src={c.cover} alt="" loading="lazy" /></figure>
           </article>
         ))}
       </div>
