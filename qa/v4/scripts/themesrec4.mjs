@@ -1,0 +1,21 @@
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const [,, url, dir, w, h] = process.argv;
+fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--hide-scrollbars'] });
+const p = await b.newPage(); await p.setViewport({ width: +w, height: +h });
+await p.evaluateOnNewDocument(() => { sessionStorage.setItem('pm-intro','1'); localStorage.setItem('pm-consent','{"analytics":false,"ts":1}'); localStorage.setItem('pm-exp-v4', JSON.stringify({ theme: 'signature', intensity: 'balanced' })); });
+await p.goto(url, { waitUntil: 'load' }); await new Promise(r => setTimeout(r, 3500));
+const cdp = await p.createCDPSession(); const frames = [];
+cdp.on('Page.screencastFrame', async (f) => { frames.push({ t: f.metadata.timestamp, data: f.data }); cdp.send('Page.screencastFrameAck', { sessionId: f.sessionId }).catch(()=>{}); });
+await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 80, everyNthFrame: 1 });
+const wait = (ms) => new Promise(r => setTimeout(r, ms));
+await wait(1200); await p.click('.cc__btn'); await wait(1500);
+const errs = []; p.on('pageerror', e => errs.push(e.message)); const seq = [];
+for (const th of ['editorial', 'system', 'signature']) { await p.click(`.cc__theme--${th} input`); seq.push(th); await wait(2600); }
+await p.click('.cc__btn'); await wait(1200);
+await cdp.send('Page.stopScreencast');
+const t0 = frames[0].t; const lines = [];
+frames.forEach((f, i) => { fs.writeFileSync(`${dir}/s${String(i).padStart(5,'0')}.jpg`, Buffer.from(f.data, 'base64')); const d = i < frames.length - 1 ? frames[i + 1].t - f.t : 0.5; lines.push(`file 's${String(i).padStart(5,'0')}.jpg'\nduration ${Math.max(0.001, d).toFixed(4)}`); });
+lines.push(`file 's${String(frames.length - 1).padStart(5,'0')}.jpg'`); fs.writeFileSync(`${dir}/list.txt`, lines.join('\n') + '\n');
+console.log(JSON.stringify({ frames: frames.length, seconds: +(frames.at(-1).t - t0).toFixed(2), fps: +(frames.length / (frames.at(-1).t - t0)).toFixed(1), seq, errs }));
+await b.close();

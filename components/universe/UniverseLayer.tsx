@@ -1,5 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
+import { usePathname } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { store } from "@/lib/store";
 import type { Quality } from "./Scene";
@@ -10,8 +11,9 @@ function hasWebGL() { try { const c = document.createElement("canvas"); return !
 
 function quality(intensity: "full" | "balanced"): Quality {
   const mobile = matchMedia("(max-width: 820px), (pointer: coarse)").matches;
-  if (intensity === "full") return mobile ? { particles: 6500, blades: 700, dpr: [1, 1.5], rich: true } : { particles: 14000, blades: 1400, dpr: [1, 1.75], rich: true };
-  return mobile ? { particles: 3200, blades: 360, dpr: [1, 1.25], rich: false } : { particles: 6000, blades: 600, dpr: [1, 1.25], rich: false };
+  // Mobile always uses the simplified sculpture: no transmission pass, no light beam, fewer curve segments
+  if (intensity === "full") return mobile ? { dpr: [1, 1.5], glass: false, beam: false, segments: 20 } : { dpr: [1, 1.75], glass: true, beam: true, segments: 40 };
+  return mobile ? { dpr: [1, 1.25], glass: false, beam: false, segments: 16 } : { dpr: [1, 1.4], glass: false, beam: true, segments: 28 };
 }
 
 /** Fixed full-viewport layer behind the page: WebGL universe (Full/Balanced) or a static art-directed backdrop (Essential / no WebGL). */
@@ -19,6 +21,8 @@ export default function UniverseLayer() {
   const intensity = useSyncExternalStore(store.subscribe, () => store.get().intensity, () => "full" as const);
   const [ok, setOk] = useState<null | boolean>(null);
   const [armed, setArmed] = useState(false);
+  // The signature sculpture belongs to the homepage; internal pages stay content-led (no canvas, GPU idle).
+  const home = /^\/(ar|en)\/?$/.test(usePathname() || "");
   const reduced = typeof window !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   useEffect(() => {
@@ -44,14 +48,14 @@ export default function UniverseLayer() {
     return () => { removeEventListener("pointermove", onMove); removeEventListener("pointerup", onEnd); document.removeEventListener("pointerleave", onLeave); };
   }, []);
 
-  const live = ok && armed && intensity !== "essential";
+  const live = ok && armed && home && intensity !== "essential";
   return (
     <div className="universe" aria-hidden="true">
       <div className="universe__backdrop" />
       <div className="universe__art" />
       {live && <div className="universe__canvas"><Scene key={intensity} q={quality(intensity as "full" | "balanced")} reduced={reduced} /></div>}
       <div className="universe__vignette" />
-      <div className="universe__grain" />
+      
     </div>
   );
 }

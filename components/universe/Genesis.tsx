@@ -37,7 +37,9 @@ export default function Genesis({ locale }: { locale: Locale }) {
     store.set({ introActive: true, scene: "genesis", sceneProgress: 0 });
     const mark = (i: number) => setDone((d) => { const n = [...d]; n[i] = true; return n; });
     (document as any).fonts?.ready.then(() => mark(0)) ?? mark(0);
-    const sceneCheck = () => { const s = store.get(); if (s.sceneReady || s.webgl === "off" || s.intensity === "essential") { mark(1); return true; } return false; };
+    const sceneCheck = () => { const s = store.get(); // the sculpture only lives on the homepage; elsewhere there is no 3D task to wait for
+      const home = /^\/(ar|en)\/?$/.test(location.pathname);
+      if (s.sceneReady || s.webgl === "off" || s.intensity === "essential" || !home) { mark(1); return true; } return false; };
     if (!sceneCheck()) { const un = store.subscribe(() => { if (sceneCheck()) un(); }); }
     if (document.readyState === "complete") mark(2); else addEventListener("load", () => mark(2), { once: true });
     window.setTimeout(finish, 7000); // recovery: never hold the visitor longer than this
@@ -58,12 +60,15 @@ export default function Genesis({ locale }: { locale: Locale }) {
   return (
     <div className={`genesis ${leaving ? "is-leaving" : ""} ${active ? "is-active" : ""}`} data-step={count} role="dialog" aria-modal="false" aria-label={t.entering}>
       <div className="genesis__stage" aria-hidden="true">
-        <svg className="genesis__web" viewBox="-200 -200 400 400">
-          {Array.from({ length: 6 }, (_, i) => { const a = (i / 6) * Math.PI * 2 - Math.PI / 2; const x = Math.cos(a) * 120, y = Math.sin(a) * 120; return (
-            <g key={i} style={{ ["--i" as any]: i }}><line x1="0" y1="0" x2={x} y2={y} /><circle cx={x} cy={y} r="3" /></g>); })}
-          <circle className="genesis__ring" r="120" />
+        {/* V4: the three portals of the sculpture are drawn as line plans, one per real loading task */}
+        <svg className="genesis__web genesis__plan" viewBox="-160 -170 320 210">
+          {[{ w: 230, h: 225, t: 17 }, { w: 205, h: 202, t: 15 }, { w: 180, h: 180, t: 14 }].map((a, i) => {
+            const R = a.w / 2, r = R - a.t, ih = a.h - a.t;
+            const d = `M${-R} 0 V${-(a.h - R)} A${R} ${R} 0 0 1 ${R} ${-(a.h - R)} V0 H${r} V${-(ih - r)} A${r} ${r} 0 0 0 ${-r} ${-(ih - r)} V0 Z`;
+            return <path key={i} d={d} pathLength={1} style={{ ["--i" as any]: i }} transform={`scale(${0.62 + i * 0.0}) translate(${(i - 1) * 26} 0)`} />;
+          })}
+          <path className="genesis__base" d="M-130 8 H130" pathLength={1} />
         </svg>
-        <span className="genesis__dot" />
         <img className="genesis__mark logo--onDark" src="/brand/pureminds-logo-white.png" alt="" width={260} height={56} /><img className="genesis__mark logo--onLight" src="/brand/pureminds-logo-navy.png" alt="" width={260} height={56} />
       </div>
       <div className="genesis__ui">

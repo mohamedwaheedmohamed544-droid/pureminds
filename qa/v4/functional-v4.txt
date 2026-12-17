@@ -1,0 +1,55 @@
+PASS theme signature/ar: applied before paint
+PASS theme signature/ar: axe (WCAG 2.2 AA) with control center open
+PASS theme signature/ar: no runtime errors
+PASS theme signature/en: applied before paint
+PASS theme signature/en: axe (WCAG 2.2 AA) with control center open
+PASS theme signature/en: no runtime errors
+PASS theme editorial/ar: applied before paint
+PASS theme editorial/ar: axe (WCAG 2.2 AA) with control center open
+PASS theme editorial/ar: no runtime errors
+PASS theme editorial/en: applied before paint
+PASS theme editorial/en: axe (WCAG 2.2 AA) with control center open
+PASS theme editorial/en: no runtime errors
+PASS system theme follows OS light
+PASS system theme follows OS dark
+PASS theme switch: applied without reload
+PASS theme switch: persisted
+PASS theme persists across pages
+PASS intensity full: WebGL canvas
+PASS intensity balanced: WebGL canvas
+PASS intensity essential: static art, no canvas
+PASS intensity auto + reduced motion: static art, no canvas
+PASS genesis: shown on first visit
+PASS genesis: skip ends intro and remembers it for the session
+PASS genesis: not shown again in same session
+PASS genesis: replay from control center
+PASS genesis: completes on real progress (≤7s timeout)
+PASS genesis: skipped under reduced motion
+PASS genesis: Arabic labels
+PASS audio: off by default
+PASS audio: enabled from control center and persisted
+PASS audio: mix sliders (master/music/ambient/interaction/video)
+PASS audio: master level persisted
+PASS audio: no runtime errors
+PASS control center: opens with keyboard, Escape closes, focus returns
+PASS portfolio: no empty category in public filters
+PASS deep link to chapter + rail highlights it
+PASS V3 "Light Studio" preference migrates to Editorial
+PASS sculpture renders in the hero
+PASS sculpture stops rendering outside its chapters (GPU idle)
+PASS sculpture resumes in the closing chapter
+PASS hero hotspots are labelled links to the three worlds
+PASS no WebGL canvas on internal pages
+PASS proof of impact: 8 full-bleed projects with case links and authentic covers
+PASS layout ar 360px: no horizontal overflow + mobile CTA bar
+PASS layout ar 390px: no horizontal overflow + mobile CTA bar
+PASS layout ar 430px: no horizontal overflow + mobile CTA bar
+PASS layout ar 768px: no horizontal overflow
+PASS layout ar 1024px: no horizontal overflow
+PASS layout en 360px: no horizontal overflow + mobile CTA bar
+PASS layout en 390px: no horizontal overflow + mobile CTA bar
+PASS layout en 430px: no horizontal overflow + mobile CTA bar
+PASS layout en 768px: no horizontal overflow
+PASS layout en 1024px: no horizontal overflow
+
+53/53 passed

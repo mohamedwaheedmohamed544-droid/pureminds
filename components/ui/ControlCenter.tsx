@@ -9,16 +9,16 @@ import { other, type Locale } from "@/lib/i18n";
 import type { IntensityPref, ThemePref } from "@/lib/experience";
 
 const T = {
-  ar: { open: "إعدادات التجربة", title: "التجربة", appearance: "المظهر", themes: { signature: "التوقيع الغامر", light: "استوديو فاتح", editorial: "تحريري داكن", system: "حسب الجهاز" }, intensity: "شدة التجربة",
+  ar: { open: "إعدادات التجربة", title: "التجربة", appearance: "المظهر", themes: { signature: "التجربة السينمائية", editorial: "التجربة التحريرية", system: "حسب الجهاز" }, intensity: "شدة التجربة",
     intens: { auto: "تلقائي", full: "كاملة", balanced: "متوازنة", essential: "أساسية" }, intensHelp: { auto: "يُختار وفق قدرات جهازك", full: "كل المؤثرات ثلاثية الأبعاد", balanced: "مؤثرات أخف وأداء أعلى", essential: "بدون ثلاثي الأبعاد وحركة أقل" },
     sound: "الصوت", soundOn: "تشغيل", soundOff: "إيقاف", master: "المستوى العام", music: "الموسيقى", ambient: "الأجواء", fx: "أصوات التفاعل", video: "صوت الفيديو", resetAudio: "إعادة ضبط الصوت",
     lang: "English", replay: "إعادة المقدمة", full: "ملء الشاشة", reset: "إعادة كل الإعدادات", close: "إغلاق", chapters: "الفصول" },
-  en: { open: "Experience settings", title: "Experience", appearance: "Appearance", themes: { signature: "Signature Immersive", light: "Light Studio", editorial: "Dark Editorial", system: "System" }, intensity: "Experience intensity",
+  en: { open: "Experience settings", title: "Experience", appearance: "Appearance", themes: { signature: "Signature experience", editorial: "Editorial experience", system: "System" }, intensity: "Experience intensity",
     intens: { auto: "Auto", full: "Full", balanced: "Balanced", essential: "Essential" }, intensHelp: { auto: "Chosen for your device", full: "All 3D effects", balanced: "Lighter effects, faster", essential: "No 3D, minimal motion" },
     sound: "Sound", soundOn: "On", soundOff: "Off", master: "Master", music: "Music", ambient: "Ambience", fx: "Interaction sounds", video: "Video sound", resetAudio: "Reset audio",
     lang: "العربية", replay: "Replay intro", full: "Fullscreen", reset: "Reset all preferences", close: "Close", chapters: "Chapters" },
 };
-const THEMES: ThemePref[] = ["signature", "light", "editorial", "system"];
+const THEMES: ThemePref[] = ["signature", "editorial", "system"];
 const INTENS: IntensityPref[] = ["auto", "full", "balanced", "essential"];
 
 export default function ControlCenter({ locale }: { locale: Locale }) {

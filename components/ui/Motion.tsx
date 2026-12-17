@@ -61,6 +61,37 @@ export default function Motion() {
           gsap.fromTo(words, { yPercent: 110 }, { yPercent: 0, duration: 1.1, stagger: 0.045, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 90%", once: true } });
         });
         // Concept → reality: media is revealed by scroll (clip) while its blueprint grid fades out
+        // World 01: the hall is drawn as a line plan, then the real pavilion fills it in
+        gsap.utils.toArray<HTMLElement>("[data-concept]").forEach((fig) => {
+          const paths = fig.querySelectorAll<SVGPathElement>("[data-draw]");
+          paths.forEach((p) => { const L = p.getTotalLength(); p.style.strokeDasharray = `${L}`; p.style.strokeDashoffset = `${L}`; });
+          const tl = gsap.timeline({ scrollTrigger: { trigger: fig, start: "top 85%", end: "bottom 35%", scrub: 0.6 } });
+          tl.to(paths, { strokeDashoffset: 0, stagger: 0.05, ease: "none", duration: 0.5 }, 0)
+            .fromTo(fig.querySelector(".w4e__photo"), { clipPath: "inset(0 0 100% 0)", scale: 1.08 }, { clipPath: "inset(0 0 0% 0)", scale: 1, ease: "none", duration: 0.45 }, 0.45)
+            .to(fig.querySelector(".w4e__plan"), { opacity: 0.18, ease: "none", duration: 0.3 }, 0.6)
+            .fromTo(fig.querySelector(".w4e__c2"), { opacity: 0 }, { opacity: 1, duration: 0.15 }, 0.8)
+            .to(fig.querySelector(".w4e__c1"), { opacity: 0.35, duration: 0.15 }, 0.8);
+        });
+        // World 02: one message unfolds into the formats it lives in
+        gsap.utils.toArray<HTMLElement>("[data-fan]").forEach((box) => {
+          const fmts = box.querySelectorAll<HTMLElement>(".w4c__fmt");
+          gsap.timeline({ scrollTrigger: { trigger: box, start: "top 80%", end: "center 40%", scrub: 0.6 } })
+            .fromTo(fmts, { x: 0, y: 0, rotate: 0, scale: 0.4, opacity: 0 }, { x: (i) => ["-62%", "58%", "-48%", "52%"][i % 4], y: (i) => ["-58%", "-46%", "52%", "60%"][i % 4], rotate: (i) => [-6, 5, 4, -5][i % 4], scale: 1, opacity: 1, stagger: 0.08, ease: "none" }, 0)
+            .fromTo(box.querySelector(".w4c__word"), { letterSpacing: "0.2em" }, { letterSpacing: "0em", ease: "none" }, 0);
+        });
+        // World 03: the lens iris opens onto the studio
+        gsap.utils.toArray<HTMLElement>("[data-iris]").forEach((lens) => {
+          const blades = lens.querySelectorAll<SVGPathElement>(".w4p__blade");
+          gsap.timeline({ scrollTrigger: { trigger: lens, start: "top 85%", end: "center 45%", scrub: 0.6 } })
+            .fromTo(blades, { attr: { d: "M0 0 L120 -30 L120 120 L-20 120 Z" } }, { attr: { d: "M70 -30 L120 -30 L120 120 L95 120 Z" }, ease: "none" }, 0)
+            .fromTo(lens.querySelector(".w4p__iris"), { rotate: 0 }, { rotate: 60, ease: "none" }, 0)
+            .fromTo(lens.querySelector("img"), { scale: 1.25 }, { scale: 1, ease: "none" }, 0);
+        });
+        // Proof of Impact: slow push-in on each full-bleed project as it passes
+        gsap.utils.toArray<HTMLElement>(".proof__panel").forEach((panel) => {
+          const img = panel.querySelector(".cmedia__img");
+          if (img) gsap.fromTo(img, { scale: 1.14, yPercent: -4 }, { scale: 1, yPercent: 4, ease: "none", scrollTrigger: { trigger: panel, start: "top bottom", end: "bottom top", scrub: true } });
+        });
         gsap.utils.toArray<HTMLElement>("[data-clip]").forEach((el) => {
           const bp = el.querySelector(".blueprint");
           const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 92%", end: "top 38%", scrub: 0.6 } });

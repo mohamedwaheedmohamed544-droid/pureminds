@@ -27,3 +27,22 @@
 | ui-ux-pro-max | V1 (guidelines carried into V3) | Contrast, touch targets, focus states, reduced motion |
 | animejs | **Not loaded in V3** | GSAP already covers timelines and staggers; adding Anime.js would duplicate the engine |
 | animated-component-libraries | **Not loaded in V3** | Magic UI and React Bits need Tailwind + Motion, which this codebase does not use; components were hand-built instead |
+
+---
+
+## V4 reference pass (17 Dec 2026)
+All nine references in the V4 brief were fetched. As before, the fetch tool returns **page text only**: no motion, 3D, video or sound was observed running, and no screenshots were taken. Nothing was copied.
+
+| Reference | Fetched | Observations from the page text | Used in V4 |
+|---|---|---|---|
+| lusion.co | Yes | Hero states what they make in one sentence; Play Reel and PLAY/MUTE controls; featured work as tagged entries; "Let's talk" in the header | Hero says what PureMinds does in one line; sound is user-controlled |
+| momentfactory.com | Yes | Looping video behind one headline; large full-width imagery with minimal text (name, category, venue); work split by type | Proof of Impact: full-bleed photography, title, category, one action |
+| active-theory.com | Fetched, **unreliable** | The returned text describes a fintech/UX shop, not the studio, likely a stale or wrong cached copy | Not used |
+| futuredeluxe.com | Yes | Video hero that does not autoplay; a "Reduce motion?" control in the page header; work as brand + title | Video never autoplays under reduced motion or Save-Data; Intensity control |
+| unit9.com | Yes | Three pillar reels (Experiential, Interactive, Film) as the main entry points | Three worlds, each linking to its capability page |
+| immersive-g.com | Yes | One aspirational statement; projects as short text blurbs | Short, confident homepage copy |
+| locomotive.ca | Yes | Featured work then "All Work"; language switch in the header; canonical language URLs | Featured projects clearly separated from the full portfolio |
+| dogstudio.co | Yes | Letter-split headline; showreel overlay; "Toggle sound" in the header | Sound toggle in the header (kept); letter-split limited to the Latin hero word |
+| instrument.com | Yes | Repeated "Start a Project" CTA; work filter tabs | Start a Project in the header, hero, closing chapter and phone bar |
+
+Skills consulted in V4: frontend-design (art-direction plan and self-critique), plus the V3 set (modern-web-design, lightweight-3d-effects, web3d-integration-patterns, ui-ux-pro-max). Not used: animejs and animated-component-libraries (GSAP and hand-built components already cover the need). No image or video generation tools were used: no authentic-looking assets were generated.

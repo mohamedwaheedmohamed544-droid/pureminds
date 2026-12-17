@@ -22,3 +22,11 @@
 - **Accessibility:** automated checks only; no manual NVDA/VoiceOver/TalkBack audit yet.
 - **Recordings** are frame-by-frame captures from a software renderer. Scroll pacing is scripted and does not show real-device frame rates.
 - The `?audiolab` URL flag exposes the audio engine for offline rendering. It has no effect unless used deliberately, and it can be removed before launch.
+
+## V4 additions
+- **Homepage mobile TBT (lab):** 3.9–6.8 s with the sculpture vs 0.3 s without, measured with software WebGL. Real-device measurement is required; a phone policy decision is pending (full sculpture, still image or Essential by default).
+- **Assets:** no photograph reaches 1920 px; the 8 flagship panels upscale 1.1–2.4×. No authorised project films exist yet. Communications has no case studies. Group company logos are missing.
+- **Sculpture:** reviewed only in a software renderer; material and lighting tuning on real GPUs is still to do.
+- **Self-assessed score:** 74/100, below the 90 target. Not an independent review.
+- **Accessibility:** automated checks only.
+- **Sound:** procedural and original; the demo soundtrack is an offline render that follows the logged interaction times.

@@ -1,31 +1,30 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { href, type Locale } from "@/lib/i18n";
-import { store } from "@/lib/store";
 
 type L = { id: string; lat: number; lng: number; kind: string; name: string; country: string; event?: string; projects: { slug: string; title: string }[]; pending: boolean };
 
-/** Accessible location list that steers the 3D globe. Works as a plain list without WebGL. */
+/** Beyond Borders: an editorial world map (Natural Earth land, static SVG mask) with project locations, driven by an accessible list. */
 export default function GlobeExplorer({ locale, items, labels }: {
   locale: Locale; items: L[]; labels: { list: string; none: string; base: string; project: string; intl: string; country: string; pending: string; mapAlt: string };
 }) {
   const [sel, setSel] = useState<string | null>(null);
-  useEffect(() => () => store.set({ globeTarget: null }), []);
   const pick = (l: L) => {
     const next = sel === l.id ? null : l.id;
     setSel(next);
-    store.set({ globeTarget: next ? { lat: l.lat, lng: l.lng } : null });
   };
   const kindLabel = (k: string) => (k === "base" ? labels.base : k === "project" ? labels.project : k === "international" ? labels.intl : labels.country);
   return (
     <div className="foot">
-      <div className="foot__stage" aria-hidden="true">
-        <svg className="globe-fallback" viewBox="0 0 360 180" width="100%" role="img" aria-label={labels.mapAlt}>
-          <rect width="360" height="180" fill="none" stroke="rgba(255,255,255,.15)" />
-          {[30, 60, 90, 120, 150].map((y) => <line key={y} x1="0" x2="360" y1={y} y2={y} stroke="rgba(255,255,255,.08)" />)}
-          {items.map((l) => <circle key={l.id} cx={l.lng + 180} cy={90 - l.lat} r={sel === l.id ? 5 : 3} fill={l.kind === "international" ? "#F6AA08" : l.kind === "country" ? "#fff" : "#F75226"} />)}
-        </svg>
+      <div className="foot__stage map4" aria-hidden="true">
+        <div className="map4__land" />
+        {items.map((l) => (
+          <span key={l.id} className={`map4__pin ${sel === l.id ? "is-on" : ""}`} data-kind={l.kind}
+            style={{ left: `${((l.lng + 180) / 360) * 100}%`, top: `${((90 - l.lat) / 180) * 100}%` }}>
+            {sel === l.id && <span className="map4__label">{l.name}</span>}
+          </span>
+        ))}
       </div>
       <div className="foot__panel">
         <div className="legend">

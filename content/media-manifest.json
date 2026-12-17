@@ -1,0 +1,1481 @@
+{
+ "generated_by": "scripts/make-media-manifest.py",
+ "videos": [],
+ "note": "No authorised project films were supplied; every project uses photography. CinematicMedia plays a film automatically once a project JSON sets \"video\".",
+ "items": [
+  {
+   "id": "aljouf-airport",
+   "url": "/media/aljouf-airport.webp",
+   "projects": [
+    "aljouf-airport"
+   ],
+   "source": "Company profile 2027, pp. 40 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 816,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 46726,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "argpf",
+   "url": "/media/argpf.webp",
+   "projects": [
+    "argpf"
+   ],
+   "source": "Company profile 2027, pp. 42 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 890,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 71316,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "ceo-award",
+   "url": "/media/ceo-award.webp",
+   "projects": [
+    "ceo-excellence-award"
+   ],
+   "source": "Company profile 2027, pp. 36 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 596,
+   "height": 576,
+   "format": "WEBP",
+   "bytes": 30768,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "cityscape-2025",
+   "url": "/media/cityscape-2025.webp",
+   "projects": [
+    "cityscape-global-2025"
+   ],
+   "source": "Company profile 2027, pp. 51 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1024,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 43410,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p35",
+   "url": "/media/collage/p35.webp",
+   "projects": [
+    "gosh7"
+   ],
+   "source": "Company profile 2027, p. 35 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1258,
+   "height": 707,
+   "format": "WEBP",
+   "bytes": 116182,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p36",
+   "url": "/media/collage/p36.webp",
+   "projects": [
+    "ceo-excellence-award"
+   ],
+   "source": "Company profile 2027, p. 36 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 161122,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p37",
+   "url": "/media/collage/p37.webp",
+   "projects": [
+    "nsmo-2026"
+   ],
+   "source": "Company profile 2027, p. 37 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 126904,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p38",
+   "url": "/media/collage/p38.webp",
+   "projects": [
+    "nsmo-2026"
+   ],
+   "source": "Company profile 2027, p. 38 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 174390,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p39",
+   "url": "/media/collage/p39.webp",
+   "projects": [
+    "consumer-protection-model"
+   ],
+   "source": "Company profile 2027, p. 39 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 208700,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p40",
+   "url": "/media/collage/p40.webp",
+   "projects": [
+    "aljouf-airport"
+   ],
+   "source": "Company profile 2027, p. 40 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 152120,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p41",
+   "url": "/media/collage/p41.webp",
+   "projects": [
+    "king-abdulaziz-quality-award"
+   ],
+   "source": "Company profile 2027, p. 41 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 116162,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p42",
+   "url": "/media/collage/p42.webp",
+   "projects": [
+    "argpf"
+   ],
+   "source": "Company profile 2027, p. 42 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 177256,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p43",
+   "url": "/media/collage/p43.webp",
+   "projects": [
+    "sera-transformation-program"
+   ],
+   "source": "Company profile 2027, p. 43 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 153326,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p44",
+   "url": "/media/collage/p44.webp",
+   "projects": [
+    "engineering-quality-of-life-forum"
+   ],
+   "source": "Company profile 2027, p. 44 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 133834,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p45",
+   "url": "/media/collage/p45.webp",
+   "projects": [
+    "digital-government-launches"
+   ],
+   "source": "Company profile 2027, p. 45 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 160970,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p46",
+   "url": "/media/collage/p46.webp",
+   "projects": [
+    "saudi-exim-global-partners-forum"
+   ],
+   "source": "Company profile 2027, p. 46 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 182840,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p47",
+   "url": "/media/collage/p47.webp",
+   "projects": [
+    "taif-airport-terminal"
+   ],
+   "source": "Company profile 2027, p. 47 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 96260,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p48",
+   "url": "/media/collage/p48.webp",
+   "projects": [
+    "taif-airport-terminal"
+   ],
+   "source": "Company profile 2027, p. 48 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 114750,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p49",
+   "url": "/media/collage/p49.webp",
+   "projects": [
+    "international-engineering-conference-3"
+   ],
+   "source": "Company profile 2027, p. 49 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 82538,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p50",
+   "url": "/media/collage/p50.webp",
+   "projects": [
+    "sera-annual-ceremony"
+   ],
+   "source": "Company profile 2027, p. 50 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 187006,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p51",
+   "url": "/media/collage/p51.webp",
+   "projects": [
+    "cityscape-global-2025"
+   ],
+   "source": "Company profile 2027, p. 51 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 147846,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p52",
+   "url": "/media/collage/p52.webp",
+   "projects": [
+    "expo-2025-osaka"
+   ],
+   "source": "Company profile 2027, p. 52 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 108686,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p53",
+   "url": "/media/collage/p53.webp",
+   "projects": [
+    "expo-2025-osaka"
+   ],
+   "source": "Company profile 2027, p. 53 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 118786,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p54",
+   "url": "/media/collage/p54.webp",
+   "projects": [
+    "food-loss-waste-results"
+   ],
+   "source": "Company profile 2027, p. 54 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 153740,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p55",
+   "url": "/media/collage/p55.webp",
+   "projects": [
+    "electrathon-2025"
+   ],
+   "source": "Company profile 2027, p. 55 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 151560,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p56",
+   "url": "/media/collage/p56.webp",
+   "projects": [
+    "kotler-awards"
+   ],
+   "source": "Company profile 2027, p. 56 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 178938,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p57",
+   "url": "/media/collage/p57.webp",
+   "projects": [
+    "great-futures-ncc"
+   ],
+   "source": "Company profile 2027, p. 57 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 127130,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p58",
+   "url": "/media/collage/p58.webp",
+   "projects": [
+    "cop16-icesco-pavilion"
+   ],
+   "source": "Company profile 2027, p. 58 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 111728,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p59",
+   "url": "/media/collage/p59.webp",
+   "projects": [
+    "gcc-power-2024"
+   ],
+   "source": "Company profile 2027, p. 59 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 165538,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p60",
+   "url": "/media/collage/p60.webp",
+   "projects": [
+    "sec-cybersecurity"
+   ],
+   "source": "Company profile 2027, p. 60 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 123088,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p61",
+   "url": "/media/collage/p61.webp",
+   "projects": [
+    "waste-management-investment-forum"
+   ],
+   "source": "Company profile 2027, p. 61 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 103758,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p62",
+   "url": "/media/collage/p62.webp",
+   "projects": [
+    "special-integrated-logistics-zone"
+   ],
+   "source": "Company profile 2027, p. 62 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 74900,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p63",
+   "url": "/media/collage/p63.webp",
+   "projects": [
+    "gasgi-eid-celebration"
+   ],
+   "source": "Company profile 2027, p. 63 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 188208,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p69",
+   "url": "/media/collage/p69.webp",
+   "projects": [
+    "win-istanbul-saudi-pavilion"
+   ],
+   "source": "Company profile 2027, p. 69 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 140586,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p70",
+   "url": "/media/collage/p70.webp",
+   "projects": [
+    "cop29-saudi-pavilion"
+   ],
+   "source": "Company profile 2027, p. 70 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 120540,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p71",
+   "url": "/media/collage/p71.webp",
+   "projects": [
+    "cop29-saudi-pavilion"
+   ],
+   "source": "Company profile 2027, p. 71 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 160350,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p72",
+   "url": "/media/collage/p72.webp",
+   "projects": [
+    "world-defense-show-2024"
+   ],
+   "source": "Company profile 2027, p. 72 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 133250,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p73",
+   "url": "/media/collage/p73.webp",
+   "projects": [
+    "kharj-industrial-forum"
+   ],
+   "source": "Company profile 2027, p. 73 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 134804,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p74",
+   "url": "/media/collage/p74.webp",
+   "projects": [
+    "leap-2024"
+   ],
+   "source": "Company profile 2027, p. 74 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 148504,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p75",
+   "url": "/media/collage/p75.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 75 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 133362,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p76",
+   "url": "/media/collage/p76.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 76 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 109782,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p77",
+   "url": "/media/collage/p77.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 77 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 154540,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p78",
+   "url": "/media/collage/p78.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 78 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 127972,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p79",
+   "url": "/media/collage/p79.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 79 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 150376,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p80",
+   "url": "/media/collage/p80.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 80 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 164320,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p81",
+   "url": "/media/collage/p81.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 81 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 183046,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p82",
+   "url": "/media/collage/p82.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 82 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 139872,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p83",
+   "url": "/media/collage/p83.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 83 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 140834,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "profile-p84",
+   "url": "/media/collage/p84.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, p. 84 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 900,
+   "format": "WEBP",
+   "bytes": 133362,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "cop16-icesco",
+   "url": "/media/cop16-icesco.webp",
+   "projects": [
+    "cop16-icesco-pavilion"
+   ],
+   "source": "Company profile 2027, pp. 58 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 956,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 32250,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "cop29",
+   "url": "/media/cop29.webp",
+   "projects": [
+    "cop29-saudi-pavilion"
+   ],
+   "source": "Company profile 2027, pp. 70, 71 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1120,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 54488,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "dga-launches",
+   "url": "/media/dga-launches.webp",
+   "projects": [
+    "digital-government-launches"
+   ],
+   "source": "Company profile 2027, pp. 45 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 960,
+   "height": 530,
+   "format": "WEBP",
+   "bytes": 59932,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "electrathon-2025",
+   "url": "/media/electrathon-2025.webp",
+   "projects": [
+    "electrathon-2025"
+   ],
+   "source": "Company profile 2027, pp. 55 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 890,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 60468,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "engineering-qol",
+   "url": "/media/engineering-qol.webp",
+   "projects": [
+    "engineering-quality-of-life-forum"
+   ],
+   "source": "Company profile 2027, pp. 44 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 840,
+   "height": 360,
+   "format": "WEBP",
+   "bytes": 49214,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "expo-osaka-1",
+   "url": "/media/expo-osaka-1.webp",
+   "projects": [
+    "expo-2025-osaka"
+   ],
+   "source": "Company profile 2027, pp. 52, 53 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 800,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 37958,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "expo-osaka-2",
+   "url": "/media/expo-osaka-2.webp",
+   "projects": [],
+   "source": "Company profile 2027 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 664,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 32750,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "food-loss",
+   "url": "/media/food-loss.webp",
+   "projects": [
+    "food-loss-waste-results"
+   ],
+   "source": "Company profile 2027, pp. 54 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 890,
+   "height": 580,
+   "format": "WEBP",
+   "bytes": 78868,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "gaca-matarat",
+   "url": "/media/gaca-matarat.webp",
+   "projects": [
+    "pavilions-selected-builds"
+   ],
+   "source": "Company profile 2027, pp. 75, 76, 77, 78, 79, 80, 81, 82, 83, 84 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1170,
+   "height": 650,
+   "format": "WEBP",
+   "bytes": 72034,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "gasgi-eid",
+   "url": "/media/gasgi-eid.webp",
+   "projects": [
+    "gasgi-eid-celebration"
+   ],
+   "source": "Company profile 2027, pp. 63 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 483,
+   "format": "WEBP",
+   "bytes": 130268,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "gcc-power-2024",
+   "url": "/media/gcc-power-2024.webp",
+   "projects": [
+    "gcc-power-2024"
+   ],
+   "source": "Company profile 2027, pp. 59 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 930,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 76572,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "gosh7-cover",
+   "url": "/media/gosh7-cover.webp",
+   "projects": [
+    "gosh7"
+   ],
+   "source": "Company profile 2027, pp. 35 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1258,
+   "height": 707,
+   "format": "WEBP",
+   "bytes": 134244,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "kaqa",
+   "url": "/media/kaqa.webp",
+   "projects": [
+    "king-abdulaziz-quality-award"
+   ],
+   "source": "Company profile 2027, pp. 41 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1180,
+   "height": 576,
+   "format": "WEBP",
+   "bytes": 55490,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "kharj-forum",
+   "url": "/media/kharj-forum.webp",
+   "projects": [
+    "kharj-industrial-forum"
+   ],
+   "source": "Company profile 2027, pp. 73 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 910,
+   "height": 640,
+   "format": "WEBP",
+   "bytes": 81182,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "kotler-awards",
+   "url": "/media/kotler-awards.webp",
+   "projects": [
+    "kotler-awards"
+   ],
+   "source": "Company profile 2027, pp. 56 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1600,
+   "height": 480,
+   "format": "WEBP",
+   "bytes": 128552,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "leader-alsulaim",
+   "url": "/media/leader-alsulaim.webp",
+   "projects": [],
+   "source": "Leadership portrait (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 248,
+   "height": 256,
+   "format": "WEBP",
+   "bytes": 10918,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "leader-zaiter",
+   "url": "/media/leader-zaiter.webp",
+   "projects": [],
+   "source": "Leadership portrait (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 248,
+   "height": 256,
+   "format": "WEBP",
+   "bytes": 2924,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "leap-2024",
+   "url": "/media/leap-2024.webp",
+   "projects": [
+    "leap-2024"
+   ],
+   "source": "Company profile 2027, pp. 74 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 988,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 60116,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "mwan-forum",
+   "url": "/media/mwan-forum.webp",
+   "projects": [
+    "waste-management-investment-forum"
+   ],
+   "source": "Company profile 2027, pp. 61 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 700,
+   "height": 600,
+   "format": "WEBP",
+   "bytes": 47488,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "ncc-great-future",
+   "url": "/media/ncc-great-future.webp",
+   "projects": [
+    "great-futures-ncc"
+   ],
+   "source": "Company profile 2027, pp. 57 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1120,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 63948,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "nsmo-2026",
+   "url": "/media/nsmo-2026.webp",
+   "projects": [
+    "nsmo-2026"
+   ],
+   "source": "Company profile 2027, pp. 37, 38 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 672,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 38238,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "office",
+   "url": "/media/office.webp",
+   "projects": [],
+   "source": "Office (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 580,
+   "height": 780,
+   "format": "WEBP",
+   "bytes": 41476,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "pure-daily",
+   "url": "/media/pure-daily.webp",
+   "projects": [],
+   "source": "PURE DAILY unit (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 901,
+   "height": 451,
+   "format": "WEBP",
+   "bytes": 36516,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "pure-post",
+   "url": "/media/pure-post.webp",
+   "projects": [],
+   "source": "PURE POST unit (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 901,
+   "height": 451,
+   "format": "WEBP",
+   "bytes": 48978,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "saudi-exim",
+   "url": "/media/saudi-exim.webp",
+   "projects": [
+    "saudi-exim-global-partners-forum"
+   ],
+   "source": "Company profile 2027, pp. 46 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 890,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 72490,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "sce-conference",
+   "url": "/media/sce-conference.webp",
+   "projects": [
+    "international-engineering-conference-3"
+   ],
+   "source": "Company profile 2027, pp. 49 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1300,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 38176,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "sec-cyber",
+   "url": "/media/sec-cyber.webp",
+   "projects": [
+    "sec-cybersecurity"
+   ],
+   "source": "Company profile 2027, pp. 60 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 800,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 44570,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "sera-annual",
+   "url": "/media/sera-annual.webp",
+   "projects": [
+    "sera-annual-ceremony"
+   ],
+   "source": "Company profile 2027, pp. 50 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 816,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 59198,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "sera-consumer",
+   "url": "/media/sera-consumer.webp",
+   "projects": [
+    "consumer-protection-model"
+   ],
+   "source": "Company profile 2027, pp. 39 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 766,
+   "height": 420,
+   "format": "WEBP",
+   "bytes": 75318,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "sera-transformation",
+   "url": "/media/sera-transformation.webp",
+   "projects": [
+    "sera-transformation-program"
+   ],
+   "source": "Company profile 2027, pp. 43 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1320,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 58766,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "silz-launch",
+   "url": "/media/silz-launch.webp",
+   "projects": [
+    "special-integrated-logistics-zone"
+   ],
+   "source": "Company profile 2027, pp. 62 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1220,
+   "height": 960,
+   "format": "WEBP",
+   "bytes": 69424,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "studio-stage",
+   "url": "/media/studio-stage.webp",
+   "projects": [],
+   "source": "PureMinds Studio (profile pp. 11, 19)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1000,
+   "height": 1080,
+   "format": "WEBP",
+   "bytes": 90902,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "taif-airport-2",
+   "url": "/media/taif-airport-2.webp",
+   "projects": [],
+   "source": "Company profile 2027 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1280,
+   "height": 530,
+   "format": "WEBP",
+   "bytes": 70238,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "taif-airport",
+   "url": "/media/taif-airport.webp",
+   "projects": [
+    "taif-airport-terminal"
+   ],
+   "source": "Company profile 2027, pp. 47, 48 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1350,
+   "height": 422,
+   "format": "WEBP",
+   "bytes": 58686,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "team-grid",
+   "url": "/media/team-grid.webp",
+   "projects": [],
+   "source": "Team portraits (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 345,
+   "height": 530,
+   "format": "WEBP",
+   "bytes": 31142,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "team-kaqa",
+   "url": "/media/team-kaqa.webp",
+   "projects": [],
+   "source": "Team at KAQA (profile)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 663,
+   "height": 824,
+   "format": "WEBP",
+   "bytes": 95392,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "wds-2024",
+   "url": "/media/wds-2024.webp",
+   "projects": [
+    "world-defense-show-2024"
+   ],
+   "source": "Company profile 2027, pp. 72 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 760,
+   "height": 540,
+   "format": "WEBP",
+   "bytes": 53092,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "win-hannover",
+   "url": "/media/win-hannover.webp",
+   "projects": [
+    "win-istanbul-saudi-pavilion"
+   ],
+   "source": "Company profile 2027, pp. 69 (extracted)",
+   "ownership": "PureMinds — taken from the company profile supplied for this website",
+   "width": 1320,
+   "height": 500,
+   "format": "WEBP",
+   "bytes": 72164,
+   "compression": "WebP (lossy), re-encoded from profile page renders",
+   "fullBleedReady": false,
+   "publicationApproval": "pending PureMinds approval",
+   "type": "photograph"
+  },
+  {
+   "id": "world-land",
+   "url": "/media/world-land.svg",
+   "projects": [],
+   "source": "Natural Earth 110m land (public domain) via world-atlas (ISC) — generated by scripts/make-world-map.mjs",
+   "ownership": "Open data (public domain / ISC)",
+   "width": null,
+   "height": null,
+   "format": "SVG",
+   "bytes": 54535,
+   "compression": "Vector",
+   "fullBleedReady": false,
+   "publicationApproval": "n/a",
+   "type": "map data"
+  }
+ ]
+}

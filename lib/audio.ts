@@ -10,20 +10,21 @@ const mtof = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
 type Score = { chord: number[]; cutoff: number; warmth: number; air: number; texture: [number, number, number]; arp?: { bpm: number; pattern: number[]; notes: number[]; level: number }; pulse?: number; music: number };
 // chord: MIDI notes · warmth 0 (glassy) → 1 (warm sines) · texture: [band Hz, Q, level] · pulse: low heartbeat level
 export const SCORE: Record<SceneKey, Score> = {
-  genesis:    { chord: [38, 50, 57], cutoff: 420, warmth: 0.8, air: 0.25, texture: [3200, 0.7, 0.10], music: 0.6 },
-  hero:       { chord: [50, 57, 64, 66, 73], cutoff: 950, warmth: 0.5, air: 0.18, texture: [2400, 0.6, 0.06], music: 0.9 },
-  connection: { chord: [47, 54, 57, 61, 62], cutoff: 1100, warmth: 0.45, air: 0.12, texture: [1800, 0.8, 0.05], arp: { bpm: 84, pattern: [1, 0, 1, 0, 1, 1, 0, 1], notes: [69, 73, 74, 78], level: 0.16 }, music: 0.8 },
-  events:     { chord: [43, 50, 57, 59, 64], cutoff: 1200, warmth: 0.35, air: 0.1, texture: [900, 1.2, 0.05], arp: { bpm: 96, pattern: [1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0], notes: [62, 67, 69, 71, 74], level: 0.18 }, pulse: 0.22, music: 0.8 },
-  campaigns:  { chord: [40, 47, 54, 55, 62], cutoff: 1350, warmth: 0.3, air: 0.12, texture: [3800, 1.5, 0.04], arp: { bpm: 100, pattern: [1, 0, 0, 1, 0, 0, 1, 0], notes: [64, 66, 71, 74, 78], level: 0.17 }, music: 0.8 },
-  production: { chord: [45, 52, 59, 64], cutoff: 700, warmth: 0.55, air: 0.2, texture: [2000, 2.2, 0.08], pulse: 0.12, music: 0.85 },
-  reality:    { chord: [42, 49, 57, 64, 69], cutoff: 1500, warmth: 0.4, air: 0.15, texture: [2600, 0.9, 0.06], music: 0.9 },
-  gallery:    { chord: [50, 57, 66], cutoff: 800, warmth: 0.7, air: 0.1, texture: [2200, 0.6, 0.03], music: 0.5 },
-  ecosystem:  { chord: [38, 45, 50, 54, 57, 62], cutoff: 1000, warmth: 0.6, air: 0.12, texture: [1500, 0.7, 0.04], arp: { bpm: 72, pattern: [1, 0, 0, 0, 1, 0, 0, 0], notes: [74, 78, 81], level: 0.12 }, music: 0.85 },
-  inside:     { chord: [49, 56, 59, 64], cutoff: 650, warmth: 0.5, air: 0.08, texture: [120, 3, 0.07], pulse: 0.1, music: 0.7 },
-  globe:      { chord: [43, 50, 54, 59], cutoff: 1250, warmth: 0.5, air: 0.22, texture: [5200, 0.5, 0.05], music: 0.8 },
+  // V4: cinematic, room-like textures; no pulses, no looping arpeggios. Chapters differ by harmony, filter and room tone.
+  genesis:    { chord: [38, 50, 57], cutoff: 420, warmth: 0.8, air: 0.2, texture: [3200, 0.7, 0.08], music: 0.6 },
+  hero:       { chord: [38, 50, 57, 62, 66], cutoff: 900, warmth: 0.6, air: 0.16, texture: [2400, 0.6, 0.05], music: 0.9 },   // the stage: open D, warm
+  connection: { chord: [43, 50, 55, 59, 62], cutoff: 1050, warmth: 0.55, air: 0.12, texture: [1800, 0.8, 0.04], music: 0.8 }, // many minds: G add9
+  events:     { chord: [36, 43, 50, 55, 59], cutoff: 1150, warmth: 0.45, air: 0.1, texture: [260, 0.9, 0.06], music: 0.8 },   // a hall: low room tone
+  campaigns:  { chord: [41, 48, 55, 57, 64], cutoff: 1400, warmth: 0.3, air: 0.16, texture: [4200, 1.2, 0.035], music: 0.75 }, // editorial: bright air
+  production: { chord: [45, 52, 57, 60, 64], cutoff: 700, warmth: 0.6, air: 0.22, texture: [6800, 3.0, 0.03], music: 0.8 },   // studio: tape hiss band
+  reality:    { chord: [42, 49, 57, 64, 69], cutoff: 1500, warmth: 0.4, air: 0.15, texture: [2600, 0.9, 0.05], music: 0.85 },
+  gallery:    { chord: [38, 50, 57], cutoff: 650, warmth: 0.8, air: 0.06, texture: [2200, 0.6, 0.02], music: 0.4 },      // proof: almost silent, the work leads
+  ecosystem:  { chord: [38, 45, 50, 54, 57, 62], cutoff: 1000, warmth: 0.6, air: 0.12, texture: [1500, 0.7, 0.035], music: 0.8 },
+  inside:     { chord: [45, 52, 57, 61], cutoff: 680, warmth: 0.55, air: 0.08, texture: [180, 2.4, 0.05], music: 0.7 },
+  globe:      { chord: [43, 50, 54, 59, 62], cutoff: 1250, warmth: 0.5, air: 0.2, texture: [5200, 0.5, 0.04], music: 0.8 },
   people:     { chord: [50, 54, 57, 64], cutoff: 1300, warmth: 0.9, air: 0.08, texture: [1200, 0.5, 0.03], music: 0.85 },
-  impact:     { chord: [38, 45, 54, 57, 62, 66], cutoff: 1700, warmth: 0.55, air: 0.14, texture: [2800, 0.6, 0.05], music: 1 },
-  ambient:    { chord: [50, 57, 64], cutoff: 800, warmth: 0.6, air: 0.12, texture: [2400, 0.6, 0.04], music: 0.6 },
+  impact:     { chord: [38, 45, 50, 54, 57, 62, 66], cutoff: 1650, warmth: 0.55, air: 0.14, texture: [2800, 0.6, 0.045], music: 1 }, // the stage returns, fuller
+  ambient:    { chord: [50, 57, 64], cutoff: 800, warmth: 0.6, air: 0.12, texture: [2400, 0.6, 0.035], music: 0.6 },
 };
 export const MOTIF = [74, 81, 76, 78, 86]; // D5 A5 E5 F#5 D6 — rhythm: short · short · short · long · ring
 const MOTIF_RHYTHM = [0, 0.18, 0.36, 0.54, 0.95];

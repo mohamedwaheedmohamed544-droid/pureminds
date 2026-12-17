@@ -2,29 +2,31 @@
 // Visitor preferences: appearance, experience intensity, audio mix. Persisted locally (no account needed).
 import { store } from "./store";
 
-export type ThemePref = "signature" | "light" | "editorial" | "system";
-export type ThemeResolved = "signature" | "light" | "editorial";
+export type ThemePref = "signature" | "editorial" | "system";
+export type ThemeResolved = "signature" | "editorial";
 export type IntensityPref = "auto" | "full" | "balanced" | "essential";
 export type Intensity = "full" | "balanced" | "essential";
 export type AudioPrefs = { enabled: boolean; master: number; music: number; ambient: number; fx: number; video: number };
 export type Prefs = { theme: ThemePref; intensity: IntensityPref; audio: AudioPrefs };
 
-import { KEY } from "./prepaint";
+import { KEY, LEGACY_KEY } from "./prepaint";
 export { KEY };
 export const DEFAULT_AUDIO: AudioPrefs = { enabled: false, master: 0.8, music: 0.7, ambient: 0.6, fx: 0.5, video: 1 };
 export const DEFAULTS: Prefs = { theme: "signature", intensity: "auto", audio: DEFAULT_AUDIO };
 
 export function loadPrefs(): Prefs {
   try {
-    const p = JSON.parse(localStorage.getItem(KEY) || "{}");
-    return { theme: p.theme || DEFAULTS.theme, intensity: p.intensity || DEFAULTS.intensity, audio: { ...DEFAULT_AUDIO, ...(p.audio || {}) } };
+    const raw = localStorage.getItem(KEY); let p = JSON.parse(raw || "{}");
+    if (!raw) { p = JSON.parse(localStorage.getItem(LEGACY_KEY) || "{}"); if (p.theme) p.theme = p.theme === "light" ? "editorial" : p.theme === "editorial" ? "signature" : p.theme; }
+    const theme: ThemePref = ["signature", "editorial", "system"].includes(p.theme) ? p.theme : DEFAULTS.theme;
+    return { theme, intensity: p.intensity || DEFAULTS.intensity, audio: { ...DEFAULT_AUDIO, ...(p.audio || {}) } };
   } catch { return { ...DEFAULTS, audio: { ...DEFAULT_AUDIO } }; }
 }
 export function savePrefs(p: Prefs) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch {} }
 
 export function resolveTheme(t: ThemePref): ThemeResolved {
   if (t !== "system") return t;
-  return matchMedia("(prefers-color-scheme: light)").matches ? "light" : "editorial";
+  return matchMedia("(prefers-color-scheme: light)").matches ? "editorial" : "signature";
 }
 
 /** Capability-based recommendation for "auto". */
@@ -50,7 +52,7 @@ export function applyPrefs(p: Prefs, opts: { animate?: boolean; origin?: { x: nu
   const commit = () => {
     d.dataset.theme = theme; d.dataset.themePref = p.theme; d.dataset.intensity = intensity;
     const meta = document.querySelector('meta[name="theme-color"]');
-    meta?.setAttribute("content", theme === "light" ? "#f3f4f1" : theme === "editorial" ? "#0d0e10" : "#020b16");
+    meta?.setAttribute("content", theme === "editorial" ? "#f3f4f1" : "#020b16");
     store.set({ theme, intensity });
   };
   const changingTheme = d.dataset.theme !== theme;

@@ -4,7 +4,7 @@ import { dict, href } from "@/lib/i18n";
 import { meta } from "@/lib/seo";
 import { getCapabilities, getEcosystem } from "@/lib/content";
 import { PageHero, Eyebrow } from "@/components/ui/bits";
-import EcosystemNetwork from "@/components/home/EcosystemNetwork";
+import EcosystemModules from "@/components/home/EcosystemModules";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params; return meta(locale, "ecosystem", dict[locale].home.ecoTitle, dict[locale].home.ecoIntro);
@@ -17,7 +17,7 @@ export default async function Eco({ params }: { params: Promise<{ locale: Locale
       <section className="section" data-scene="ecosystem">
         <div className="wrap">
           <h2 className="sr">{t.home.ecoTitle}</h2>
-          <EcosystemNetwork locale={locale} items={eco} capNames={Object.fromEntries(caps.map((x) => [x.slug, x.name]))} labels={{ select: t.ui.select, caps: t.ui.capabilitiesLinked, more: t.ui.learnMore, core: "PureMinds" }} />
+          <EcosystemModules locale={locale} items={eco as any} capNames={Object.fromEntries(caps.map((x) => [x.slug, x.name]))} labels={{ serves: t.v4.ecoServes, more: t.ui.learnMore, core: "PureMinds", logoPending: t.v4.logoPending }} />
           <Eyebrow>{t.ui.list}</Eyebrow>
           <ul className="eco__list" data-stagger>
             {eco.map((e) => <li key={e.slug}><Link className="eco__item" style={{ display: "block", height: "100%" }} href={href(locale, `ecosystem/${e.slug}`)}><span className={`badge ${e.relation === "owned" ? "badge--owned" : ""}`}>{e.relationLabel}</span><h2>{e.name}</h2><p className="kicker" style={{ fontSize: "var(--t-sm)" }}>{e.role}</p><p>{e.desc}</p></Link></li>)}

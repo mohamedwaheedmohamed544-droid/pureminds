@@ -65,3 +65,10 @@ It is keyboard-operable: Escape closes and focus returns to the button.
 - `dir="rtl"`; the rail, labels and progress bars mirror.
 - Arabic text animates per **word**, never per letter.
 - Alexandria is self-hosted and preloaded for `/ar/`.
+
+## V4 changes
+- **Themes:** two primary experiences, **Signature** and **Editorial** (+ System). The V3 Light Studio became Editorial; Dark Editorial was retired. Stored V3 preferences migrate (`pm-exp-v3` → `pm-exp-v4`).
+- **Scene:** the particle universe was replaced by the signature sculpture (see `V4-CREATIVE-DIRECTION.md` §5). It renders only on the homepage, in chapters 01, 02 and 08, and stops elsewhere.
+- **Low-power mode:** if frames average over 50 ms after warm-up, the sculpture redraws only on scroll (≤ 8 per second). `html[data-lowpower="1"]` is set.
+- **Genesis:** draws the sculpture's three portals as line plans, one per real loading task (replaces the node web).
+- **Globe:** the WebGL globe was replaced by an editorial SVG map (Natural Earth land as a CSS mask, no runtime JS) with the same accessible location list.

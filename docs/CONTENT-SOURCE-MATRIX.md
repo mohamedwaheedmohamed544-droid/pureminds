@@ -64,3 +64,26 @@ Genesis loader (steps, skip, "Enter with sound"), Control Center (theme names: S
 
 ## Arabic chapter-name translations
 The chapter names come from the V3 brief in English. Arabic renderings («الذكاء الإبداعي»، «قوة الترابط»، «من الفكرة إلى الواقع»، «معرض المشاريع»، «الأثر») are site translations (type 5) and need brand approval.
+
+---
+
+## V4 homepage copy
+Type 5c = interface or narrative copy **supplied in the V4 brief by the client**, used as given (Arabic where the brief gave it). Type 5 = written for the site (proposal).
+
+| Field | AR | EN | Type | Note |
+|---|---|---|---|---|
+| Hero statement | PURE-MINDS WITH AUTHENTIC IMPACT. | same | 1 | pp. 3, 13 |
+| Hero positioning | مجموعة إبداعية سعودية متكاملة، نصنع التجارب ونبني الأثر. | An integrated Saudi creative group, shaping experiences and creating impact. | 5c | from the brief |
+| CTAs | استكشف عالمنا / ابدأ مشروعك | Explore our world / Start a project | 5c | |
+| Ch. 02 headline | عقول متعددة.. وأثر واحد | Many minds. One impact. | 5c | |
+| Ch. 02 lede | منظومة واحدة تجمع الفكرة والتخطيط والإنتاج والتصنيع والتشغيل والتوثيق تحت سقف واحد. | One group that brings… under one roof. | 4 | condensed from p. 4 (the six steps are verbatim) |
+| Ch. 03 title | ثلاثة عوالم.. رؤية واحدة | Three worlds, one vision | 5c | |
+| World headlines | نصنع تجارب تبقى / نحوّل الرسائل إلى معنى / نمنح الخيال حياة | We create experiences that stay. / We turn messages into meaning. / We bring imagination to life. | 5c (EN) / 5 (AR written natively, not translated word for word) | AR needs approval |
+| World names and service lists | p. 14 names; service names from the capability pages | | 1 / 4 | |
+| Communications note | دراسات حالة الحملات… قيد الإعداد | Campaign and media-center case studies are being prepared… | 5 | honest placeholder; no events relabelled |
+| Proof / Ecosystem / Inside / Beyond titles | شواهد الأثر / منظومة واحدة مترابطة / خلف كل أثر.. عملية متقنة / حضور بلا حدود | Proof of impact / One connected ecosystem / Behind every impact, there is a process. / Beyond borders | 5c (EN) / 5 (AR) | |
+| Project panels | titles, categories, places, years from the project files | | 1 / 3 | |
+| Closing headline | لنصنع القادم معًا | LET'S CREATE WHAT'S NEXT. | 5c | **Supplied by the client in the V4 brief.** V3 had removed an equivalent line that the agency wrote unprompted; it is reinstated here because the client asked for it |
+| Closing eyebrow | من الفكرة إلى الأثر.. مالنا حدود | From idea to impact — no limits. | 1 / 3 | p. 95 |
+| Closing lede | نتطلع للشراكة معكم في مشروعكم القادم. | We look forward to partnering with you on your next project. | 1 / 3 | p. 95 |
+| Logo note, video controls, conversion bar | | | 5 | functional UI |
